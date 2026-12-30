@@ -4,6 +4,8 @@ A free Telugu calendar for 2027 that shows good and careful days **based on your
 
 Every result says whose fortune it is based on, for example "This is shown based on the fortunes of your Amma, Nanna and you".
 
+**Open the calendar: <https://thisisshivasai.github.io/telugu-fortune-calendar-2027/>**
+
 It is a plain website. There is no sign-up, no server program and no database. Birth details stay in the visitor's own browser.
 
 | The page | Wall calendar | Day card | Birthday card |
@@ -204,7 +206,7 @@ python3 page.py
 ```
 
 ```bash
-python3 website.py
+python3 website.py https://thisisshivasai.github.io/telugu-fortune-calendar-2027
 ```
 
 To make a wall calendar page from a JSON file (needs Node.js), here with a made-up family:

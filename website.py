@@ -2,6 +2,7 @@
 import os,re,shutil,sys,zipfile
 url=(sys.argv[1].rstrip('/') if len(sys.argv)>1 else '')
 O='docs';shutil.rmtree(O,ignore_errors=True);shutil.copytree('site',O)
+open(O+'/.nojekyll','w').close()
 def r(s,a,b):
     assert s.count(a)==1,(s.count(a),a[:90]);return s.replace(a,b)
 h=open('site/index.html').read()
