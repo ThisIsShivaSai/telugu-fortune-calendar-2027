@@ -1,0 +1,6 @@
+.DS_Store
+chk.js
+*.zip
+*.pdf
+__pycache__/
+wording/*.html

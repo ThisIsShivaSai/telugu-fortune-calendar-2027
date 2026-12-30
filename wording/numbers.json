@@ -1,0 +1,3398 @@
+[
+ {
+  "n": 1,
+  "te": "మంచి రోజు",
+  "en": "Good day",
+  "part": "Daily results"
+ },
+ {
+  "n": 2,
+  "te": "మామూలు రోజు",
+  "en": "Ordinary day",
+  "part": "Daily results"
+ },
+ {
+  "n": 3,
+  "te": "జాగ్రత్త",
+  "en": "Be careful",
+  "part": "Daily results"
+ },
+ {
+  "n": 4,
+  "te": "మీ కుటుంబానికి మంచి రోజు",
+  "en": "Good day for your family",
+  "part": "Daily results"
+ },
+ {
+  "n": 5,
+  "te": "జాగ్రత్తగా ఉండండి",
+  "en": "Be careful today",
+  "part": "Daily results"
+ },
+ {
+  "n": 6,
+  "te": "ఉత్సాహంగా గడిచే రోజు. మాటకు విలువ పెరుగుతుంది.",
+  "en": "A cheerful day, and words carry weight.",
+  "part": "Daily results"
+ },
+ {
+  "n": 7,
+  "te": "ఖర్చులు కొంచెం పెరగవచ్చు. నెమ్మదిగా, మర్యాదగా మాట్లాడండి.",
+  "en": "Spending can creep up. Keep your words gentle.",
+  "part": "Daily results"
+ },
+ {
+  "n": 8,
+  "te": "ధైర్యం పెరుగుతుంది. ఆగిపోయిన పనిని మళ్లీ మొదలుపెట్టండి.",
+  "en": "Courage rises. Pick up the task you had put aside.",
+  "part": "Daily results"
+ },
+ {
+  "n": 9,
+  "te": "ఇంటి విషయాల్లో ఓపిక అవసరం. కాస్త విశ్రాంతి తీసుకోండి.",
+  "en": "Home matters need patience. Take some rest.",
+  "part": "Daily results"
+ },
+ {
+  "n": 10,
+  "te": "మనసులో ఆలోచనలు ఎక్కువగా ఉంటాయి. పెద్ద నిర్ణయం తీసుకునే ముందు మరోసారి ఆలోచించండి.",
+  "en": "Your mind is busy. Check once more before a big decision.",
+  "part": "Daily results"
+ },
+ {
+  "n": 11,
+  "te": "అడ్డంకులు తొలగిపోతాయి. పోటీల్లో పైచేయి సాధిస్తారు.",
+  "en": "Obstacles clear, and you do well in competition.",
+  "part": "Daily results"
+ },
+ {
+  "n": 12,
+  "te": "బంధాలు బలపడతాయి. కలిసి చేసే పనులు కలిసొస్తాయి.",
+  "en": "Relationships grow stronger. Work done together pays off.",
+  "part": "Daily results"
+ },
+ {
+  "n": 13,
+  "te": "చంద్రాష్టమం ఉంది. కొత్త పనులు వాయిదా వేసుకుని, ప్రశాంతంగా ఉండండి.",
+  "en": "This is Chandrashtamam. Leave new starts for another day and stay calm.",
+  "part": "Daily results"
+ },
+ {
+  "n": 14,
+  "te": "పెద్దల సలహా ఉపయోగపడుతుంది. ఫలితాలు కొంచెం ఆలస్యం కావచ్చు.",
+  "en": "An elder's advice helps. Results may take a little longer.",
+  "part": "Daily results"
+ },
+ {
+  "n": 15,
+  "te": "పనిలో గుర్తింపు వస్తుంది. ముఖ్యమైన పనులకు అనుకూలం.",
+  "en": "Work gets noticed. Good for important tasks.",
+  "part": "Daily results"
+ },
+ {
+  "n": 16,
+  "te": "లాభాలు, శుభవార్తలు అందే అవకాశం ఉంది.",
+  "en": "A day that favours gains and good news.",
+  "part": "Daily results"
+ },
+ {
+  "n": 17,
+  "te": "ఖర్చులు, అలసట ఎక్కువగా ఉండవచ్చు. త్వరగా నిద్రపోండి.",
+  "en": "Expenses and tiredness can rise. Sleep early.",
+  "part": "Daily results"
+ },
+ {
+  "n": 18,
+  "te": "జన్మతార: జన్మ నక్షత్రం వచ్చిన రోజు. పూజకు, దానధర్మాలకు మంచిది.",
+  "en": "Janma tara: Your birth star day: good for prayer and giving.",
+  "part": "Daily results"
+ },
+ {
+  "n": 19,
+  "te": "సంపత్తార: డబ్బుకు సంబంధించిన పనులకు అనుకూలం.",
+  "en": "Sampat tara: Favours money matters.",
+  "part": "Daily results"
+ },
+ {
+  "n": 20,
+  "te": "విపత్తార: తొందరపడకండి, సాహసాలు చేయకండి.",
+  "en": "Vipat tara: Avoid haste and risk.",
+  "part": "Daily results"
+ },
+ {
+  "n": 21,
+  "te": "క్షేమతార: ప్రయాణాలకు, ఇంటి పనులకు మంచిది.",
+  "en": "Kshema tara: Good for travel and home.",
+  "part": "Daily results"
+ },
+ {
+  "n": 22,
+  "te": "ప్రత్యక్తార: వాదనలకు దూరంగా ఉండండి.",
+  "en": "Pratyak tara: Stay out of arguments.",
+  "part": "Daily results"
+ },
+ {
+  "n": 23,
+  "te": "సాధనతార: చదువుకు, కొత్త పనులు మొదలుపెట్టడానికి మంచిది.",
+  "en": "Sadhana tara: Good for study and starting new work.",
+  "part": "Daily results"
+ },
+ {
+  "n": 24,
+  "te": "నైధనతార: ముఖ్యమైన పనులు మరో రోజుకు వాయిదా వేసుకోండి.",
+  "en": "Naidhana tara: Keep important work for another day.",
+  "part": "Daily results"
+ },
+ {
+  "n": 25,
+  "te": "మిత్రతార: స్నేహితులను, బంధువులను కలవడానికి మంచిది.",
+  "en": "Mitra tara: Good for meeting friends and family.",
+  "part": "Daily results"
+ },
+ {
+  "n": 26,
+  "te": "పరమమిత్రతార: అడిగితే సహాయం అందుతుంది.",
+  "en": "Parama mitra tara: Ask for help and you will find it.",
+  "part": "Daily results"
+ },
+ {
+  "n": 27,
+  "te": "తారాబలం బాగుంది కాబట్టి కొంత ఊరటగా ఉంటుంది.",
+  "en": "Your star is supportive, which softens the day.",
+  "part": "Daily results"
+ },
+ {
+  "n": 28,
+  "te": "కానీ తారాబలం తక్కువగా ఉంది, అందుకే తొందరపడకండి.",
+  "en": "Your star is weak today, though, so do not rush.",
+  "part": "Daily results"
+ },
+ {
+  "n": 29,
+  "te": "ఈ ఫలితాలు మీ జాతకం ఆధారంగా చెప్పినవి",
+  "en": "This is shown based on your fortune",
+  "part": "Daily results"
+ },
+ {
+  "n": 30,
+  "te": "ఈ ఫలితాలు మీ అమ్మ జాతకం ఆధారంగా చెప్పినవి",
+  "en": "This is shown based on the fortune of your Amma",
+  "part": "Daily results"
+ },
+ {
+  "n": 31,
+  "te": "ఈ ఫలితాలు మీ కొడుకు జాతకం ఆధారంగా చెప్పినవి",
+  "en": "This is shown based on the fortune of your son",
+  "part": "Daily results"
+ },
+ {
+  "n": 32,
+  "te": "ఈ ఫలితాలు మీ కూతురి, మీ జాతకాల ఆధారంగా చెప్పినవి",
+  "en": "This is shown based on the fortunes of your daughter and you",
+  "part": "Daily results"
+ },
+ {
+  "n": 33,
+  "te": "ఈ ఫలితాలు మీ తమ్ముడి జాతకం ఆధారంగా చెప్పినవి",
+  "en": "This is shown based on the fortune of your younger brother",
+  "part": "Daily results"
+ },
+ {
+  "n": 34,
+  "te": "ఈ ఫలితాలు మీ అమ్మ, నాన్న, మీ జాతకాల ఆధారంగా చెప్పినవి",
+  "en": "This is shown based on the fortunes of your Amma, Nanna and you",
+  "part": "Daily results"
+ },
+ {
+  "n": 35,
+  "te": "పుట్టినరోజు శుభాకాంక్షలు",
+  "en": "Happy Birthday",
+  "part": "Birthday and anniversary cards"
+ },
+ {
+  "n": 36,
+  "te": "60వ పుట్టినరోజు శుభాకాంక్షలు",
+  "en": "Happy 60th Birthday",
+  "part": "Birthday and anniversary cards"
+ },
+ {
+  "n": 37,
+  "te": "మీరు ఆయురారోగ్యాలతో, ఆనందంగా ఉండాలి. మీ ఆశీస్సులు మాకు ఎప్పుడూ కావాలి.",
+  "en": "Wishing you long life, good health and joy. May your blessings always be with us.",
+  "part": "Birthday and anniversary cards"
+ },
+ {
+  "n": 38,
+  "te": "ప్రేమతో, మీ కుటుంబం",
+  "en": "With love from your family",
+  "part": "Birthday and anniversary cards"
+ },
+ {
+  "n": 39,
+  "te": "మీరు ఆరోగ్యంగా, ఆనందంగా ఉండాలి. మీరు కోరుకున్నవన్నీ జరగాలి.",
+  "en": "May you stay healthy and happy, and may all your wishes come true.",
+  "part": "Birthday and anniversary cards"
+ },
+ {
+  "n": 40,
+  "te": "ప్రేమతో",
+  "en": "With love",
+  "part": "Birthday and anniversary cards"
+ },
+ {
+  "n": 41,
+  "te": "ఎప్పుడూ నవ్వుతూ, బాగా చదువుకుని గొప్పగా ఎదగాలి.",
+  "en": "Keep smiling, learn well and grow up to do great things.",
+  "part": "Birthday and anniversary cards"
+ },
+ {
+  "n": 42,
+  "te": "పెళ్లిరోజు శుభాకాంక్షలు",
+  "en": "Happy Wedding Anniversary",
+  "part": "Birthday and anniversary cards"
+ },
+ {
+  "n": 43,
+  "te": "25వ పెళ్లిరోజు శుభాకాంక్షలు",
+  "en": "Happy 25th Wedding Anniversary",
+  "part": "Birthday and anniversary cards"
+ },
+ {
+  "n": 44,
+  "te": "మీ జంట నిండు నూరేళ్లు ఇలాగే ప్రేమగా, ఆనందంగా ఉండాలి.",
+  "en": "May you both share a hundred years of love and happiness.",
+  "part": "Birthday and anniversary cards"
+ },
+ {
+  "n": 45,
+  "te": "మీ ప్రేమ మాకు ఎప్పుడూ ఆదర్శం. మీరిద్దరూ ఆయురారోగ్యాలతో ఉండాలి.",
+  "en": "Your love is an example to us all. May you both enjoy long life and good health.",
+  "part": "Birthday and anniversary cards"
+ },
+ {
+  "n": 46,
+  "te": "మనం ఎప్పుడూ ఇలాగే ప్రేమగా, కలిసి ఆనందంగా ఉండాలి.",
+  "en": "May we always stay together, in love and happiness.",
+  "part": "Birthday and anniversary cards"
+ },
+ {
+  "n": 47,
+  "te": "మా కుటుంబం నుంచి మీ కుటుంబానికి",
+  "en": "From our family to yours",
+  "part": "Birthday and anniversary cards"
+ },
+ {
+  "n": 48,
+  "te": "2027 నూతన సంవత్సర శుభాకాంక్షలు. ఈ ఏడాది మీ ఇంట్లో ఆరోగ్యం, ఆనందం నిండాలి.",
+  "en": "Happy New Year 2027. May this year fill your home with health and joy.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 49,
+  "te": "భోగి శుభాకాంక్షలు. భోగి మంటల్లో పాత కష్టాలన్నీ కాలిపోవాలి. కొత్త వెలుగులు రావాలి.",
+  "en": "Happy Bhogi. May old troubles burn away and new light come in.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 50,
+  "te": "మకర సంక్రాంతి శుభాకాంక్షలు. మీ ఇల్లు ధాన్యంతో, మీ మనసు ఆనందంతో నిండాలి.",
+  "en": "Happy Sankranti. May your home be full of grain and your heart full of joy.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 51,
+  "te": "కనుమ శుభాకాంక్షలు. మనకు అన్నం పెట్టే రైతులకు, పశువులకు కృతజ్ఞతలు చెప్పుకుందాం.",
+  "en": "Happy Kanuma. Let us thank the farmers and cattle who feed us.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 52,
+  "te": "గణతంత్ర దినోత్సవ శుభాకాంక్షలు. మన రాజ్యాంగాన్ని గౌరవిద్దాం. అందరం కలిసి ముందుకు సాగుదాం.",
+  "en": "Happy Republic Day. Let us honour our Constitution and move forward together.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 53,
+  "te": "వసంత పంచమి శుభాకాంక్షలు. సరస్వతీదేవి దయతో పిల్లలందరికీ మంచి చదువు రావాలి.",
+  "en": "Happy Vasantha Panchami. May Goddess Saraswati bless every child with learning.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 54,
+  "te": "రథ సప్తమి శుభాకాంక్షలు. సూర్యభగవానుడు మీకు మంచి ఆరోగ్యాన్ని ప్రసాదించాలి.",
+  "en": "Happy Ratha Saptami. May the Sun God bless you with good health.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 55,
+  "te": "మహా శివరాత్రి శుభాకాంక్షలు. పరమేశ్వరుడి దయ మీ కుటుంబంపై ఎప్పుడూ ఉండాలి.",
+  "en": "Happy Maha Sivaratri. May Lord Siva always bless your family.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 56,
+  "te": "హోలీ శుభాకాంక్షలు. మీ జీవితం రంగులతో, నవ్వులతో నిండాలి.",
+  "en": "Happy Holi. May your life be full of colour and laughter.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 57,
+  "te": "శ్రీ ప్లవంగ నామ సంవత్సర ఉగాది శుభాకాంక్షలు. కొత్త ఏడాది మీ కుటుంబానికి ఆరోగ్యాన్ని, ఆనందాన్ని, విజయాన్ని ఇవ్వాలి.",
+  "en": "Happy Ugadi. May the new year bring your family health, joy and success.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 58,
+  "te": "శ్రీరామ నవమి శుభాకాంక్షలు. సీతారాముల ఆశీస్సులు మీ ఇంటిపై ఎప్పుడూ ఉండాలి.",
+  "en": "Happy Sri Rama Navami. May Sita and Rama always bless your home.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 59,
+  "te": "అక్షయ తృతీయ శుభాకాంక్షలు. మీ ఇంట్లో సిరిసంపదలు, సంతోషం ఎప్పటికీ తరగకూడదు.",
+  "en": "Happy Akshaya Tritiya. May the wealth and joy in your home never run out.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 60,
+  "te": "హనుమాన్ జయంతి శుభాకాంక్షలు. హనుమంతుడు మీకు బలాన్ని, ధైర్యాన్ని ఇవ్వాలి.",
+  "en": "Happy Hanuman Jayanti. May Lord Hanuman give you strength and courage.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 61,
+  "te": "తెలంగాణ అవతరణ దినోత్సవ శుభాకాంక్షలు. మన తెలంగాణ మరింత అభివృద్ధి చెందాలి. ప్రజలందరూ సుఖంగా ఉండాలి.",
+  "en": "Happy Telangana Formation Day. May our Telangana grow and all its people be happy.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 62,
+  "te": "తొలి ఏకాదశి శుభాకాంక్షలు. శ్రీమహావిష్ణువు దయతో మీ పనులన్నీ నెరవేరాలి.",
+  "en": "Happy Toli Ekadasi. By the grace of Lord Vishnu, may all your work succeed.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 63,
+  "te": "గురు పౌర్ణమి శుభాకాంక్షలు. మనకు దారి చూపిన గురువులందరికీ వందనాలు.",
+  "en": "Happy Guru Pournami. Our respects to every teacher who showed us the way.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 64,
+  "te": "నాగ పంచమి శుభాకాంక్షలు. నాగదేవత ఆశీస్సులు మీ కుటుంబానికి రక్షగా ఉండాలి.",
+  "en": "Happy Naga Panchami. May the blessings of Naga Devata protect your family.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 65,
+  "te": "వరలక్ష్మీ వ్రత శుభాకాంక్షలు. వరలక్ష్మీదేవి మీ ఇంట్లో సిరిసంపదలు నింపాలి.",
+  "en": "Happy Varalakshmi Vratam. May Goddess Varalakshmi fill your home with prosperity.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 66,
+  "te": "స్వాతంత్ర్య దినోత్సవ శుభాకాంక్షలు. మన స్వేచ్ఛ కోసం పోరాడిన వీరులందరికీ వందనాలు.",
+  "en": "Happy Independence Day. We salute all who fought for our freedom.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 67,
+  "te": "రాఖీ పౌర్ణమి శుభాకాంక్షలు. అన్నాచెల్లెళ్ల, అక్కాతమ్ముళ్ల ప్రేమ ఎప్పుడూ ఇలాగే ఉండాలి.",
+  "en": "Happy Rakhi. May the love of brothers and sisters always stay this strong.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 68,
+  "te": "శ్రీకృష్ణాష్టమి శుభాకాంక్షలు. చిన్నికృష్ణుడి నవ్వులా మీ ఇల్లు ఆనందంగా ఉండాలి.",
+  "en": "Happy Krishnashtami. May your home be as joyful as little Krishna’s smile.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 69,
+  "te": "వినాయక చవితి శుభాకాంక్షలు. విఘ్నేశ్వరుడి దయతో మీ పనులన్నీ ఆటంకాలు లేకుండా జరగాలి.",
+  "en": "Happy Vinayaka Chavithi. May Lord Ganesha clear every obstacle from your path.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 70,
+  "te": "దేవీ నవరాత్రి శుభాకాంక్షలు. దుర్గమ్మ తల్లి మీ కుటుంబాన్ని చల్లగా చూడాలి.",
+  "en": "Happy Navaratri. May Goddess Durga watch over your family.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 71,
+  "te": "సద్దుల బతుకమ్మ, దుర్గాష్టమి శుభాకాంక్షలు. బతుకమ్మ పూలలా మీ జీవితం అందంగా వికసించాలి.",
+  "en": "Happy Saddula Bathukamma and Durgashtami. May your life bloom like the flowers of Bathukamma.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 72,
+  "te": "గాంధీ జయంతి శుభాకాంక్షలు. సత్యం, అహింస మార్గంలో నడుద్దాం.",
+  "en": "Happy Gandhi Jayanti. Let us walk the path of truth and non-violence.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 73,
+  "te": "విజయదశమి, దసరా శుభాకాంక్షలు. చెడుపై మంచి గెలిచిన రోజు ఇది. మీకు అన్నింటా విజయం కలగాలి.",
+  "en": "Happy Dasara. Good won over evil today. May you succeed in everything.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 74,
+  "te": "అట్ల తద్ది శుభాకాంక్షలు. గౌరీదేవి ఆశీస్సులతో మీ కుటుంబం చల్లగా ఉండాలి.",
+  "en": "Happy Atla Taddi. May Goddess Gauri bless your family.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 75,
+  "te": "నరక చతుర్దశి శుభాకాంక్షలు. చీకటి పోయి మీ ఇంట్లో వెలుగు నిండాలి.",
+  "en": "Happy Naraka Chaturdasi. May darkness leave and light fill your home.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 76,
+  "te": "దీపావళి శుభాకాంక్షలు. దీపాల వెలుగులా మీ జీవితం ప్రకాశించాలి. జాగ్రత్తగా పండుగ చేసుకోండి.",
+  "en": "Happy Deepavali. May your life shine like the lamps. Celebrate safely.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 77,
+  "te": "ఆంధ్రప్రదేశ్ అవతరణ దినోత్సవ శుభాకాంక్షలు. మన ఆంధ్రప్రదేశ్ మరింత అభివృద్ధి చెందాలి. ప్రజలందరూ సుఖంగా ఉండాలి.",
+  "en": "Happy Andhra Pradesh Formation Day. May our Andhra Pradesh grow and all its people be happy.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 78,
+  "te": "నాగుల చవితి శుభాకాంక్షలు. నాగదేవత మీ ఇంటిల్లిపాదినీ చల్లగా కాపాడాలి.",
+  "en": "Happy Nagula Chavithi. May Naga Devata keep your whole household safe.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 79,
+  "te": "కార్తీక పౌర్ణమి శుభాకాంక్షలు. కార్తీక దీపం మీ ఇంట్లో వెలుగు, శాంతి నింపాలి.",
+  "en": "Happy Kartika Pournami. May the Kartika lamp fill your home with light and peace.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 80,
+  "te": "సుబ్రహ్మణ్య షష్ఠి శుభాకాంక్షలు. సుబ్రహ్మణ్యస్వామి దయ మీ పిల్లలపై ఎప్పుడూ ఉండాలి.",
+  "en": "Happy Subrahmanya Shashti. May Lord Subrahmanya always bless your children.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 81,
+  "te": "క్రిస్మస్ శుభాకాంక్షలు. మీ ఇంట్లో ప్రేమ, శాంతి, ఆనందం నిండాలి.",
+  "en": "Merry Christmas. May your home be full of love, peace and joy.",
+  "part": "Festival wishes cards"
+ },
+ {
+  "n": 82,
+  "te": "పై అధికారులతో ఓపికగా వ్యవహరించండి.",
+  "en": "Be patient with seniors.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 83,
+  "te": "పనిభారం పెరగవచ్చు. ఒక్కో పనినీ పూర్తి చేస్తూ వెళ్లండి.",
+  "en": "Workload may grow. Finish one thing at a time.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 84,
+  "te": "పనులు మామూలుగా సాగుతాయి.",
+  "en": "Work moves at its normal pace.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 85,
+  "te": "కొత్త బాధ్యతలు తీసుకునే ముందు బాగా ఆలోచించండి.",
+  "en": "Think before taking on a new duty.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 86,
+  "te": "మీ పనికి మంచి గుర్తింపు వస్తుంది.",
+  "en": "Your work gets recognised.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 87,
+  "te": "కొత్త అవకాశాల కోసం ప్రయత్నించడానికి మంచి సమయం.",
+  "en": "A good time to ask for a new opportunity.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 88,
+  "te": "అప్పులు, పెద్ద కొనుగోళ్లు తగ్గించుకోండి.",
+  "en": "Go easy on loans and big purchases.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 89,
+  "te": "ఖర్చులను ఎప్పటికప్పుడు రాసి పెట్టుకోండి.",
+  "en": "Keep a written account of expenses.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 90,
+  "te": "ఆదాయానికి తగ్గట్టే ఖర్చులు ఉంటాయి.",
+  "en": "Income and spending stay level.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 91,
+  "te": "కొద్ది కొద్దిగా పొదుపు మొదలుపెట్టండి.",
+  "en": "Start a small saving.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 92,
+  "te": "రావలసిన డబ్బు చేతికి అందే అవకాశం ఉంది.",
+  "en": "Money owed to you may arrive.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 93,
+  "te": "ఆదాయం పెరిగే అవకాశం ఉంది.",
+  "en": "Income shows signs of improving.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 94,
+  "te": "చిన్న విషయాలకు పట్టింపులకు పోకండి.",
+  "en": "Let small quarrels go.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 95,
+  "te": "అపార్థాలు రాకుండా మనసు విప్పి మాట్లాడుకోండి.",
+  "en": "Talk directly to avoid misunderstandings.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 96,
+  "te": "కుటుంబంతో సమయం గడపండి.",
+  "en": "Give your family time.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 97,
+  "te": "అందరూ కలిసి చిన్న ప్రయాణం చేస్తే సంతోషంగా ఉంటుంది.",
+  "en": "A short trip brings everyone closer.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 98,
+  "te": "ఇంట్లో సంతోషంగా ఉంటుంది. శుభకార్యాల ప్రస్తావన రావచ్చు.",
+  "en": "Joy at home and talk of celebrations.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 99,
+  "te": "బంధాలు మరింత బలపడతాయి.",
+  "en": "Relationships grow closer.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 100,
+  "te": "సరిపడా నిద్రపోండి, నీళ్లు బాగా తాగండి.",
+  "en": "Do not skip sleep and water.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 101,
+  "te": "వాహనం నెమ్మదిగా నడపండి. అలసటగా ఉంటే విశ్రాంతి తీసుకోండి.",
+  "en": "Drive slowly and take tiredness seriously.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 102,
+  "te": "రోజూ కొంతసేపు నడవడం మంచిది.",
+  "en": "A short daily walk helps.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 103,
+  "te": "వేళకు భోజనం చేయండి.",
+  "en": "Eat your meals on time.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 104,
+  "te": "ఆరోగ్యం బాగుంటుంది, ఉత్సాహంగా ఉంటారు.",
+  "en": "Energy and spirits are good.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 105,
+  "te": "వ్యాయామం మొదలుపెట్టడానికి మంచి నెల.",
+  "en": "A good month to begin new exercise.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 106,
+  "te": "చదువుపై దృష్టి తగ్గవచ్చు. ఫోన్ పక్కన పెట్టి చదవండి.",
+  "en": "Focus may slip. Put the phone away.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 107,
+  "te": "పాత పాఠాలను మళ్లీ ఒకసారి చదవండి.",
+  "en": "Revise earlier lessons.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 108,
+  "te": "రోజూ చదివితే మంచి ఫలితం ఉంటుంది.",
+  "en": "Daily study brings results.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 109,
+  "te": "సందేహాలు ఉంటే ఉపాధ్యాయులను అడగండి.",
+  "en": "Take help from teachers.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 110,
+  "te": "పరీక్షలకు, కొత్త కోర్సులకు అనుకూలమైన సమయం.",
+  "en": "Favours exams and new courses.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 111,
+  "te": "చదివింది బాగా గుర్తుంటుంది.",
+  "en": "What you learn stays with you.",
+  "part": "Monthly advice"
+ },
+ {
+  "n": 112,
+  "te": "ఏ పనినైనా ముందుండి మొదలుపెడతారు. కొంచెం ఓపిక తోడైతే ఇంకా రాణిస్తారు.",
+  "en": "You like to start things first. A little patience takes you further.",
+  "part": "Lagnam"
+ },
+ {
+  "n": 113,
+  "te": "నిలకడైన, నమ్మదగిన స్వభావం. మార్పులకు అలవాటు పడటానికి కొంచెం సమయం పడుతుంది.",
+  "en": "Steady and dependable. You accept change slowly.",
+  "part": "Lagnam"
+ },
+ {
+  "n": 114,
+  "te": "బాగా మాట్లాడతారు, కొత్త విషయాలు తెలుసుకోవాలనే ఆసక్తి ఎక్కువ. ఒక పని పూర్తి చేశాకే మరొకటి మొదలుపెట్టండి.",
+  "en": "Talkative and curious. Finish one thing before starting the next.",
+  "part": "Lagnam"
+ },
+ {
+  "n": 115,
+  "te": "కుటుంబం అంటే ఎంతో ప్రేమ. చిన్న చిన్న మాటలను మనసులో పెట్టుకోకండి.",
+  "en": "Loving and caring toward family. Do not hold on to small remarks.",
+  "part": "Lagnam"
+ },
+ {
+  "n": 116,
+  "te": "ఆత్మవిశ్వాసం, నాయకత్వం మీ బలాలు. ఇతరులను కూడా మెచ్చుకోండి.",
+  "en": "Confidence and leadership are your strengths. Praise others too.",
+  "part": "Lagnam"
+ },
+ {
+  "n": 117,
+  "te": "ప్రతి పనినీ శ్రద్ధగా, చక్కగా చేస్తారు. చిన్న తప్పులకు మిమ్మల్ని మీరు నిందించుకోకండి.",
+  "en": "You work with care and neatness. Do not be too hard on yourself.",
+  "part": "Lagnam"
+ },
+ {
+  "n": 118,
+  "te": "న్యాయంగా ఉంటారు, అందరినీ కలుపుకుని పోతారు. నిర్ణయాలను వాయిదా వేయకండి.",
+  "en": "Fair and good at bringing people together. Do not put off decisions.",
+  "part": "Lagnam"
+ },
+ {
+  "n": 119,
+  "te": "పట్టుదల, లోతుగా ఆలోచించే గుణం మీ బలాలు. కోపాన్ని అదుపులో పెట్టుకోండి.",
+  "en": "Determination and deep thinking are your strengths. Keep anger in check.",
+  "part": "Lagnam"
+ },
+ {
+  "n": 120,
+  "te": "ఆశావాదంతో ఉంటారు, నేర్చుకోవాలనే తపన ఎక్కువ. మాట ఇచ్చే ముందు ఆలోచించండి.",
+  "en": "Hopeful and eager to learn. Think before you promise.",
+  "part": "Lagnam"
+ },
+ {
+  "n": 121,
+  "te": "క్రమశిక్షణ, బాధ్యత మీ బలాలు. విశ్రాంతికి కూడా సమయం కేటాయించండి.",
+  "en": "Discipline and responsibility are your strengths. Make time for rest too.",
+  "part": "Lagnam"
+ },
+ {
+  "n": 122,
+  "te": "కొత్తగా ఆలోచిస్తారు, నలుగురికీ సహాయం చేస్తారు. మనసులోని మాటను దాచుకోకండి.",
+  "en": "You think afresh and help others. Do not hide your feelings.",
+  "part": "Lagnam"
+ },
+ {
+  "n": 123,
+  "te": "దయ, ఊహాశక్తి ఎక్కువ. అనుకున్నవి ఆచరణలో పెట్టండి.",
+  "en": "Kind and imaginative. Keep an eye on practical steps too.",
+  "part": "Lagnam"
+ },
+ {
+  "n": 124,
+  "te": "బాధ్యతలు పెరుగుతాయి. ఓపికగా చేస్తే మంచి ఫలితం ఉంటుంది.",
+  "en": "More responsibility. Patience builds a good base.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 125,
+  "te": "డబ్బు, కుటుంబ విషయాల్లో అనుకూలంగా ఉంటుంది.",
+  "en": "Supports money and family matters.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 126,
+  "te": "ఎక్కువ కష్టపడాల్సి రావచ్చు. పట్టుదల వదలకండి.",
+  "en": "Needs extra effort. Stay with it.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 127,
+  "te": "ఇల్లు, వాహనం విషయంలో బాగా ఆలోచించి నిర్ణయం తీసుకోండి.",
+  "en": "Think through home and vehicle decisions.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 128,
+  "te": "చదువుకు, పిల్లలకు, కొత్త అవకాశాలకు చాలా మంచిది.",
+  "en": "Very good for study, children and new openings.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 129,
+  "te": "ఆరోగ్యం, అప్పుల విషయంలో జాగ్రత్తగా ఉండండి.",
+  "en": "Be disciplined with health and debts.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 130,
+  "te": "పెళ్లికి, భాగస్వామ్య వ్యాపారాలకు అనుకూలం.",
+  "en": "Supports marriage and partnerships.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 131,
+  "te": "అనుకోని ఖర్చులు రావచ్చు. కొంత డబ్బు పొదుపు చేసి పెట్టుకోండి.",
+  "en": "Expenses may come. Keep savings at hand.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 132,
+  "te": "అదృష్టం కలిసొస్తుంది. పెద్దల ఆశీస్సులు ఉంటాయి.",
+  "en": "Luck and elders' blessings are with you.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 133,
+  "te": "ఉద్యోగం మారే ముందు బాగా ఆలోచించండి.",
+  "en": "Think carefully before changing jobs.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 134,
+  "te": "లాభాలకు, కోరికలు నెరవేరడానికి అనుకూలమైన సమయం.",
+  "en": "A time of gains and wishes fulfilled.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 135,
+  "te": "శుభకార్యాలకు, ప్రయాణాలకు ఖర్చు చేస్తారు.",
+  "en": "You spend on celebrations and travel.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 136,
+  "te": "ఏలినాటి శని రెండో దశ. నిదానంగా, నిజాయితీగా ముందుకు సాగండి.",
+  "en": "Middle phase of Elinati Sani. Go slowly and honestly.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 137,
+  "te": "ఏలినాటి శని చివరి దశ. డబ్బు, మాటల విషయంలో జాగ్రత్తగా ఉండండి.",
+  "en": "Last phase of Elinati Sani. Careful with money and words.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 138,
+  "te": "కష్టానికి తగ్గ ఫలితం దక్కే మంచి కాలం.",
+  "en": "A good period when hard work pays.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 139,
+  "te": "అర్ధాష్టమ శని. ఇంటి విషయాలపై శ్రద్ధ పెట్టండి, తగినంత విశ్రాంతి తీసుకోండి.",
+  "en": "Ardhashtama Sani. Look after home and rest.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 140,
+  "te": "ఏ నిర్ణయమైనా నిదానంగా తీసుకోండి.",
+  "en": "Take decisions slowly.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 141,
+  "te": "పోటీల్లో గెలుపు, పాత సమస్యలకు పరిష్కారం దొరికే కాలం.",
+  "en": "Success over rivals and old problems.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 142,
+  "te": "భాగస్వాములతో అన్ని విషయాలూ స్పష్టంగా మాట్లాడుకోండి.",
+  "en": "Keep partnerships clear.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 143,
+  "te": "అష్టమ శని. తొందరపడకండి, సాహసాలు చేయకండి.",
+  "en": "Ashtama Sani. Avoid both haste and risk.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 144,
+  "te": "పెద్దల మాట వినండి. ఫలితాలు ఆలస్యంగా వస్తాయి.",
+  "en": "Listen to elders. Results come late.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 145,
+  "te": "పని ఎక్కువగా ఉంటుంది. గుర్తింపు నెమ్మదిగా వస్తుంది.",
+  "en": "Much work, slow recognition.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 146,
+  "te": "నిలకడగా లాభాలు వచ్చే మంచి కాలం.",
+  "en": "A good period of steady gains.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 147,
+  "te": "ఏలినాటి శని మొదటి దశ. ఖర్చులు తగ్గించుకోండి, వేళకు నిద్రపోండి.",
+  "en": "First phase of Elinati Sani. Watch expenses and sleep.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 148,
+  "te": "నలుగురిలో గుర్తింపు కోరుకుంటారు. కుటుంబానికి, స్నేహితులకు సమయం ఇవ్వండి.",
+  "en": "You want recognition. Make time for family and friends.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 149,
+  "te": "మాటల్లో, డబ్బు వ్యవహారాల్లో స్పష్టంగా ఉండండి.",
+  "en": "Be clear with words and money.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 150,
+  "te": "ధైర్యం, పరిచయాలు పెరుగుతాయి.",
+  "en": "Courage and contacts grow.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 151,
+  "te": "ఇల్లు మారాలనే ఆలోచన రావచ్చు. తొందరపడకండి.",
+  "en": "You may think of moving home. No hurry.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 152,
+  "te": "కొత్త ఆలోచనలు ఎక్కువగా వస్తాయి. జూదానికి, బెట్టింగ్‌కు దూరంగా ఉండండి.",
+  "en": "Many new ideas. Stay away from gambling and betting.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 153,
+  "te": "పోటీని తట్టుకుని గెలిచే శక్తి ఉంటుంది.",
+  "en": "You have the strength to beat competition.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 154,
+  "te": "బంధాల్లో నమ్మకం చాలా ముఖ్యం.",
+  "en": "Trust matters most in relationships.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 155,
+  "te": "ఏ పత్రమైనా పూర్తిగా చదివాకే సంతకం చేయండి.",
+  "en": "Read papers before you sign.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 156,
+  "te": "దూర ప్రయాణాలపై, కొత్త విషయాలపై ఆసక్తి పెరుగుతుంది.",
+  "en": "Interest in long journeys and new subjects grows.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 157,
+  "te": "పనిలో పెద్ద లక్ష్యాలు పెట్టుకుంటారు. కుటుంబాన్ని మర్చిపోకండి.",
+  "en": "Big goals at work. Do not forget home.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 158,
+  "te": "పరిచయాల వల్ల లాభం కలుగుతుంది.",
+  "en": "Gains through your network.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 159,
+  "te": "విదేశీ వ్యవహారాలు, ఖర్చులు పెరగవచ్చు.",
+  "en": "Foreign matters and expenses increase.",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 160,
+  "te": "ఆరోగ్యం, వ్యక్తిత్వం",
+  "en": "health and self",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 161,
+  "te": "డబ్బు, కుటుంబం",
+  "en": "money and family",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 162,
+  "te": "ధైర్యం, తోబుట్టువులు",
+  "en": "courage and siblings",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 163,
+  "te": "ఇల్లు, తల్లి, వాహనం",
+  "en": "home, mother and vehicles",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 164,
+  "te": "చదువు, పిల్లలు",
+  "en": "study and children",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 165,
+  "te": "పోటీలు, అప్పులు, ఆరోగ్య అలవాట్లు",
+  "en": "competition, debts and health habits",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 166,
+  "te": "పెళ్లి, భాగస్వామ్యం",
+  "en": "marriage and partnership",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 167,
+  "te": "మార్పులు, అనుకోని విషయాలు",
+  "en": "changes and sudden matters",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 168,
+  "te": "అదృష్టం, తండ్రి, దూర ప్రయాణాలు",
+  "en": "luck, father and long journeys",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 169,
+  "te": "ఉద్యోగం, పేరు",
+  "en": "career and reputation",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 170,
+  "te": "లాభాలు, స్నేహితులు",
+  "en": "gains and friends",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 171,
+  "te": "ఖర్చులు, విదేశీ వ్యవహారాలు",
+  "en": "expenses and foreign matters",
+  "part": "Jupiter, Saturn and Rahu"
+ },
+ {
+  "n": 172,
+  "te": "ఉగాది",
+  "en": "Ugadi",
+  "part": "Festival names"
+ },
+ {
+  "n": 173,
+  "te": "శ్రీరామ నవమి",
+  "en": "Sri Rama Navami",
+  "part": "Festival names"
+ },
+ {
+  "n": 174,
+  "te": "అక్షయ తృతీయ",
+  "en": "Akshaya Tritiya",
+  "part": "Festival names"
+ },
+ {
+  "n": 175,
+  "te": "హనుమాన్ జయంతి",
+  "en": "Hanuman Jayanti (Telugu)",
+  "part": "Festival names"
+ },
+ {
+  "n": 176,
+  "te": "తొలి ఏకాదశి",
+  "en": "Toli Ekadasi",
+  "part": "Festival names"
+ },
+ {
+  "n": 177,
+  "te": "గురు పౌర్ణమి",
+  "en": "Guru Pournami",
+  "part": "Festival names"
+ },
+ {
+  "n": 178,
+  "te": "నాగ పంచమి",
+  "en": "Naga Panchami",
+  "part": "Festival names"
+ },
+ {
+  "n": 179,
+  "te": "రాఖీ పౌర్ణమి",
+  "en": "Rakhi Pournami",
+  "part": "Festival names"
+ },
+ {
+  "n": 180,
+  "te": "కృష్ణాష్టమి",
+  "en": "Krishnashtami",
+  "part": "Festival names"
+ },
+ {
+  "n": 181,
+  "te": "వినాయక చవితి",
+  "en": "Vinayaka Chavithi",
+  "part": "Festival names"
+ },
+ {
+  "n": 182,
+  "te": "మహాలయ అమావాస్య",
+  "en": "Mahalaya Amavasya",
+  "part": "Festival names"
+ },
+ {
+  "n": 183,
+  "te": "శరన్నవరాత్రుల ప్రారంభం",
+  "en": "Navaratri begins",
+  "part": "Festival names"
+ },
+ {
+  "n": 184,
+  "te": "దుర్గాష్టమి, సద్దుల బతుకమ్మ",
+  "en": "Durgashtami, Saddula Bathukamma",
+  "part": "Festival names"
+ },
+ {
+  "n": 185,
+  "te": "విజయదశమి (దసరా)",
+  "en": "Vijayadasami (Dasara)",
+  "part": "Festival names"
+ },
+ {
+  "n": 186,
+  "te": "అట్ల తద్ది",
+  "en": "Atla Taddi",
+  "part": "Festival names"
+ },
+ {
+  "n": 187,
+  "te": "నరక చతుర్దశి",
+  "en": "Naraka Chaturdasi",
+  "part": "Festival names"
+ },
+ {
+  "n": 188,
+  "te": "దీపావళి",
+  "en": "Deepavali",
+  "part": "Festival names"
+ },
+ {
+  "n": 189,
+  "te": "నాగుల చవితి",
+  "en": "Nagula Chavithi",
+  "part": "Festival names"
+ },
+ {
+  "n": 190,
+  "te": "కార్తీక పౌర్ణమి",
+  "en": "Kartika Pournami",
+  "part": "Festival names"
+ },
+ {
+  "n": 191,
+  "te": "సుబ్రహ్మణ్య షష్ఠి",
+  "en": "Subrahmanya Shashti",
+  "part": "Festival names"
+ },
+ {
+  "n": 192,
+  "te": "వసంత పంచమి",
+  "en": "Vasantha Panchami",
+  "part": "Festival names"
+ },
+ {
+  "n": 193,
+  "te": "రథ సప్తమి",
+  "en": "Ratha Saptami",
+  "part": "Festival names"
+ },
+ {
+  "n": 194,
+  "te": "మహా శివరాత్రి",
+  "en": "Maha Sivaratri",
+  "part": "Festival names"
+ },
+ {
+  "n": 195,
+  "te": "హోలీ",
+  "en": "Holi",
+  "part": "Festival names"
+ },
+ {
+  "n": 196,
+  "te": "ఆంగ్ల నూతన సంవత్సరం",
+  "en": "New Year's Day",
+  "part": "Festival names"
+ },
+ {
+  "n": 197,
+  "te": "గణతంత్ర దినోత్సవం",
+  "en": "Republic Day",
+  "part": "Festival names"
+ },
+ {
+  "n": 198,
+  "te": "తెలంగాణ అవతరణ దినోత్సవం",
+  "en": "Telangana Formation Day",
+  "part": "Festival names"
+ },
+ {
+  "n": 199,
+  "te": "స్వాతంత్ర్య దినోత్సవం",
+  "en": "Independence Day",
+  "part": "Festival names"
+ },
+ {
+  "n": 200,
+  "te": "గాంధీ జయంతి",
+  "en": "Gandhi Jayanti",
+  "part": "Festival names"
+ },
+ {
+  "n": 201,
+  "te": "ఆంధ్రప్రదేశ్ అవతరణ దినోత్సవం",
+  "en": "Andhra Pradesh Formation Day",
+  "part": "Festival names"
+ },
+ {
+  "n": 202,
+  "te": "క్రిస్మస్",
+  "en": "Christmas",
+  "part": "Festival names"
+ },
+ {
+  "n": 203,
+  "te": "భోగి",
+  "en": "Bhogi",
+  "part": "Festival names"
+ },
+ {
+  "n": 204,
+  "te": "మకర సంక్రాంతి",
+  "en": "Makara Sankranti",
+  "part": "Festival names"
+ },
+ {
+  "n": 205,
+  "te": "కనుమ",
+  "en": "Kanuma",
+  "part": "Festival names"
+ },
+ {
+  "n": 206,
+  "te": "వరలక్ష్మీ వ్రతం",
+  "en": "Varalakshmi Vratam",
+  "part": "Festival names"
+ },
+ {
+  "n": 207,
+  "te": "మేషం",
+  "en": "Mesha (Aries)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 208,
+  "te": "వృషభం",
+  "en": "Vrishabha (Taurus)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 209,
+  "te": "మిథునం",
+  "en": "Mithuna (Gemini)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 210,
+  "te": "కర్కాటకం",
+  "en": "Karkataka (Cancer)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 211,
+  "te": "సింహం",
+  "en": "Simha (Leo)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 212,
+  "te": "కన్య",
+  "en": "Kanya (Virgo)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 213,
+  "te": "తుల",
+  "en": "Tula (Libra)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 214,
+  "te": "వృశ్చికం",
+  "en": "Vrischika (Scorpio)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 215,
+  "te": "ధనుస్సు",
+  "en": "Dhanussu (Sagittarius)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 216,
+  "te": "మకరం",
+  "en": "Makara (Capricorn)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 217,
+  "te": "కుంభం",
+  "en": "Kumbha (Aquarius)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 218,
+  "te": "మీనం",
+  "en": "Meena (Pisces)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 219,
+  "te": "అశ్విని",
+  "en": "Aswini",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 220,
+  "te": "భరణి",
+  "en": "Bharani",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 221,
+  "te": "కృత్తిక",
+  "en": "Krittika",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 222,
+  "te": "రోహిణి",
+  "en": "Rohini",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 223,
+  "te": "మృగశిర",
+  "en": "Mrigasira",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 224,
+  "te": "ఆర్ద్ర",
+  "en": "Ardra",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 225,
+  "te": "పునర్వసు",
+  "en": "Punarvasu",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 226,
+  "te": "పుష్యమి",
+  "en": "Pushyami",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 227,
+  "te": "ఆశ్లేష",
+  "en": "Aslesha",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 228,
+  "te": "మఖ",
+  "en": "Makha",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 229,
+  "te": "పుబ్బ",
+  "en": "Pubba",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 230,
+  "te": "ఉత్తర",
+  "en": "Uttara",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 231,
+  "te": "హస్త",
+  "en": "Hasta",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 232,
+  "te": "చిత్త",
+  "en": "Chitta",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 233,
+  "te": "స్వాతి",
+  "en": "Swati",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 234,
+  "te": "విశాఖ",
+  "en": "Visakha",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 235,
+  "te": "అనూరాధ",
+  "en": "Anuradha",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 236,
+  "te": "జ్యేష్ఠ",
+  "en": "Jyeshtha",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 237,
+  "te": "మూల",
+  "en": "Moola",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 238,
+  "te": "పూర్వాషాఢ",
+  "en": "Purvashadha",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 239,
+  "te": "ఉత్తరాషాఢ",
+  "en": "Uttarashadha",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 240,
+  "te": "శ్రవణం",
+  "en": "Sravanam",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 241,
+  "te": "ధనిష్ఠ",
+  "en": "Dhanishta",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 242,
+  "te": "శతభిషం",
+  "en": "Satabhisham",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 243,
+  "te": "పూర్వాభాద్ర",
+  "en": "Purvabhadra",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 244,
+  "te": "ఉత్తరాభాద్ర",
+  "en": "Uttarabhadra",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 245,
+  "te": "రేవతి",
+  "en": "Revati",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 246,
+  "te": "పాడ్యమి",
+  "en": "Padyami",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 247,
+  "te": "విదియ",
+  "en": "Vidiya",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 248,
+  "te": "తదియ",
+  "en": "Tadiya",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 249,
+  "te": "చవితి",
+  "en": "Chavithi",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 250,
+  "te": "పంచమి",
+  "en": "Panchami",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 251,
+  "te": "షష్ఠి",
+  "en": "Shashti",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 252,
+  "te": "సప్తమి",
+  "en": "Saptami",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 253,
+  "te": "అష్టమి",
+  "en": "Ashtami",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 254,
+  "te": "నవమి",
+  "en": "Navami",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 255,
+  "te": "దశమి",
+  "en": "Dasami",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 256,
+  "te": "ఏకాదశి",
+  "en": "Ekadasi",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 257,
+  "te": "ద్వాదశి",
+  "en": "Dwadasi",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 258,
+  "te": "త్రయోదశి",
+  "en": "Trayodasi",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 259,
+  "te": "చతుర్దశి",
+  "en": "Chaturdasi",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 260,
+  "te": "పౌర్ణమి",
+  "en": "Pournami",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 261,
+  "te": "అమావాస్య",
+  "en": "Amavasya",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 262,
+  "te": "చైత్రం",
+  "en": "Chaitram",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 263,
+  "te": "వైశాఖం",
+  "en": "Vaisakham",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 264,
+  "te": "జ్యేష్ఠం",
+  "en": "Jyeshtham",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 265,
+  "te": "ఆషాఢం",
+  "en": "Ashadham",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 266,
+  "te": "శ్రావణం",
+  "en": "Sravanam",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 267,
+  "te": "భాద్రపదం",
+  "en": "Bhadrapadam",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 268,
+  "te": "ఆశ్వయుజం",
+  "en": "Aswayujam",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 269,
+  "te": "కార్తీకం",
+  "en": "Kartikam",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 270,
+  "te": "మార్గశిరం",
+  "en": "Margasiram",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 271,
+  "te": "పుష్యం",
+  "en": "Pushyam",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 272,
+  "te": "మాఘం",
+  "en": "Magham",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 273,
+  "te": "ఫాల్గుణం",
+  "en": "Phalgunam",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 274,
+  "te": "జనవరి",
+  "en": "January",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 275,
+  "te": "ఫిబ్రవరి",
+  "en": "February",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 276,
+  "te": "మార్చి",
+  "en": "March",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 277,
+  "te": "ఏప్రిల్",
+  "en": "April",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 278,
+  "te": "మే",
+  "en": "May",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 279,
+  "te": "జూన్",
+  "en": "June",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 280,
+  "te": "జూలై",
+  "en": "July",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 281,
+  "te": "ఆగస్టు",
+  "en": "August",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 282,
+  "te": "సెప్టెంబర్",
+  "en": "September",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 283,
+  "te": "అక్టోబర్",
+  "en": "October",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 284,
+  "te": "నవంబర్",
+  "en": "November",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 285,
+  "te": "డిసెంబర్",
+  "en": "December",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 286,
+  "te": "ఆది",
+  "en": "Sun",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 287,
+  "te": "సోమ",
+  "en": "Mon",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 288,
+  "te": "మంగళ",
+  "en": "Tue",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 289,
+  "te": "బుధ",
+  "en": "Wed",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 290,
+  "te": "గురు",
+  "en": "Thu",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 291,
+  "te": "శుక్ర",
+  "en": "Fri",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 292,
+  "te": "శని",
+  "en": "Sat",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 293,
+  "te": "ఎరుపు",
+  "en": "Red",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 294,
+  "te": "తెలుపు",
+  "en": "White",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 295,
+  "te": "ఆకుపచ్చ",
+  "en": "Green",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 296,
+  "te": "నారింజ",
+  "en": "Orange",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 297,
+  "te": "పసుపు",
+  "en": "Yellow",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 298,
+  "te": "నీలం",
+  "en": "Blue",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 299,
+  "te": "ఉద్యోగం, వ్యాపారం",
+  "en": "Work and business",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 300,
+  "te": "డబ్బు",
+  "en": "Money",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 301,
+  "te": "ప్రేమ, కుటుంబం",
+  "en": "Love and family",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 302,
+  "te": "ఆరోగ్యం",
+  "en": "Health",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 303,
+  "te": "చదువు",
+  "en": "Study",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 304,
+  "te": "మేష రాశిలో",
+  "en": "in Mesha (Aries)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 305,
+  "te": "వృషభ రాశిలో",
+  "en": "in Vrishabha (Taurus)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 306,
+  "te": "మిథున రాశిలో",
+  "en": "in Mithuna (Gemini)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 307,
+  "te": "కర్కాటక రాశిలో",
+  "en": "in Karkataka (Cancer)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 308,
+  "te": "సింహ రాశిలో",
+  "en": "in Simha (Leo)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 309,
+  "te": "కన్యా రాశిలో",
+  "en": "in Kanya (Virgo)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 310,
+  "te": "తులా రాశిలో",
+  "en": "in Tula (Libra)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 311,
+  "te": "వృశ్చిక రాశిలో",
+  "en": "in Vrischika (Scorpio)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 312,
+  "te": "ధనూ రాశిలో",
+  "en": "in Dhanussu (Sagittarius)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 313,
+  "te": "మకర రాశిలో",
+  "en": "in Makara (Capricorn)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 314,
+  "te": "కుంభ రాశిలో",
+  "en": "in Kumbha (Aquarius)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 315,
+  "te": "మీన రాశిలో",
+  "en": "in Meena (Pisces)",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 316,
+  "te": "మీరు",
+  "en": "You",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 317,
+  "te": "అమ్మ",
+  "en": "Amma",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 318,
+  "te": "నాన్న",
+  "en": "Nanna",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 319,
+  "te": "భార్య",
+  "en": "Wife",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 320,
+  "te": "భర్త",
+  "en": "Husband",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 321,
+  "te": "కొడుకు",
+  "en": "Son",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 322,
+  "te": "కూతురు",
+  "en": "Daughter",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 323,
+  "te": "అన్నయ్య",
+  "en": "Elder brother",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 324,
+  "te": "తమ్ముడు",
+  "en": "Younger brother",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 325,
+  "te": "అక్క",
+  "en": "Elder sister",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 326,
+  "te": "చెల్లి",
+  "en": "Younger sister",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 327,
+  "te": "తాతయ్య",
+  "en": "Grandfather",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 328,
+  "te": "అమ్మమ్మ",
+  "en": "Mother's mother",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 329,
+  "te": "నానమ్మ",
+  "en": "Father's mother",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 330,
+  "te": "ఇతరులు",
+  "en": "Other",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 331,
+  "te": "వ్యక్తి 1",
+  "en": "Person 1",
+  "part": "Panchangam names"
+ },
+ {
+  "n": 332,
+  "te": "ఆదివారం",
+  "en": "Sunday",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 333,
+  "te": "సోమవారం",
+  "en": "Monday",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 334,
+  "te": "మంగళవారం",
+  "en": "Tuesday",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 335,
+  "te": "బుధవారం",
+  "en": "Wednesday",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 336,
+  "te": "గురువారం",
+  "en": "Thursday",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 337,
+  "te": "శుక్రవారం",
+  "en": "Friday",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 338,
+  "te": "శనివారం",
+  "en": "Saturday",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 339,
+  "te": "మీ పుట్టినరోజు",
+  "en": "Your birthday",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 340,
+  "te": "ఎవరి కోసం?",
+  "en": "For whom?",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 341,
+  "te": "అందరికీ",
+  "en": "Everyone",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 342,
+  "te": "మీ పుట్టిన తేదీ ఇవ్వండి",
+  "en": "Enter your birthday",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 343,
+  "te": "శుద్ధ",
+  "en": "Suddha",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 344,
+  "te": "బహుళ",
+  "en": "Bahula",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 345,
+  "te": "రాహుకాలం",
+  "en": "Rahu kalam",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 346,
+  "te": "వర్జ్యం",
+  "en": "Varjyam",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 347,
+  "te": "ఈ రోజు లేదు",
+  "en": "None today",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 348,
+  "te": "దుర్ముహూర్తం",
+  "en": "Durmuhurtham",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 349,
+  "te": "పండుగ శుభాకాంక్షల కార్డులు",
+  "en": "Festival wishes cards",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 350,
+  "te": "పుట్టినరోజు కార్డు",
+  "en": "Birthday card",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 351,
+  "te": "పెళ్లిరోజు కార్డు",
+  "en": "Anniversary card",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 352,
+  "te": "వాట్సాప్ కార్డు తయారు చేయండి",
+  "en": "Make a WhatsApp card",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 353,
+  "te": "పంచాంగ వివరాలు",
+  "en": "Panchangam details",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 354,
+  "te": "తిథి",
+  "en": "Tithi",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 355,
+  "te": "ముగింపు",
+  "en": "until",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 356,
+  "te": "నక్షత్రం",
+  "en": "Nakshatram",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 357,
+  "te": "మాసం",
+  "en": "Masam",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 358,
+  "te": "మీ తార",
+  "en": "Tara",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 359,
+  "te": "చంద్రుడు",
+  "en": "Moon",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 360,
+  "te": "యమగండం",
+  "en": "Yamagandam",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 361,
+  "te": "సూర్యోదయం",
+  "en": "Sunrise",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 362,
+  "te": "సూర్యాస్తమయం",
+  "en": "Sunset",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 363,
+  "te": "పండుగ",
+  "en": "Festival",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 364,
+  "te": "మన ఇంటి రోజు",
+  "en": "Family day",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 365,
+  "te": "అందరికీ కలిసొచ్చే మంచి రోజు",
+  "en": "A good day that suits everyone",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 366,
+  "te": "1. ఏ పని కోసం?",
+  "en": "1. What is it for?",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 367,
+  "te": "2. ఎవరి కోసం?",
+  "en": "2. For whom?",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 368,
+  "te": "కుటుంబ సభ్యులను చేర్చండి",
+  "en": "Add family member",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 369,
+  "te": "3. ఏ నెలలో?",
+  "en": "3. In which month?",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 370,
+  "te": "అన్నింటికన్నా మంచి రోజు",
+  "en": "Best choice",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 371,
+  "te": "మంచి సమయం",
+  "en": "Good time",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 372,
+  "te": "ఆ రోజు వివరాలు చూడండి",
+  "en": "See that day",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 373,
+  "te": "వాట్సాప్ కోసం కాపీ చేయండి",
+  "en": "Copy for WhatsApp",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 374,
+  "te": "మీ కుటుంబం",
+  "en": "Your family",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 375,
+  "te": "ఈ పేరును నిజంగా తీసేయాలా?",
+  "en": "Remove this person?",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 376,
+  "te": "పుట్టిన తేదీ ఇవ్వాలి",
+  "en": "Birth date needed",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 377,
+  "te": "అవును, తీసేయండి",
+  "en": "Yes, remove",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 378,
+  "te": "వద్దు",
+  "en": "Keep",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 379,
+  "te": "మార్చండి",
+  "en": "Change",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 380,
+  "te": "తీసేయండి",
+  "en": "Remove",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 381,
+  "te": "మీరు ఇప్పుడు ఉంటున్న ఊరు",
+  "en": "Town where you live now",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 382,
+  "te": "ఎవరి జాతకం?",
+  "en": "Whose chart?",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 383,
+  "te": "జాతక వివరాలు",
+  "en": "Birth chart",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 384,
+  "te": "రాశి",
+  "en": "Rasi",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 385,
+  "te": "సుమారు",
+  "en": "approx.",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 386,
+  "te": "లగ్నం",
+  "en": "Lagnam",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 387,
+  "te": "పుట్టిన సమయం ఇస్తే తెలుస్తుంది",
+  "en": "Add the birth time to see it",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 388,
+  "te": "2027 తిథి పుట్టినరోజు",
+  "en": "Tithi birthday 2027",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 389,
+  "te": "అదృష్ట సంఖ్య, రంగు",
+  "en": "Lucky number, colour",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 390,
+  "te": "అదృష్ట వారం",
+  "en": "Lucky day",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 391,
+  "te": "జన్మ నక్షత్రం ఉన్న సమయం",
+  "en": "Star at birth lasted",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 392,
+  "te": "గురువు ప్రభావం చూపే విషయాలు",
+  "en": "What Jupiter influences",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 393,
+  "te": "ఈ ఏడాది గురు, శని, రాహు ఫలితాలు",
+  "en": "The big planets this year",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 394,
+  "te": "గురువు",
+  "en": "Jupiter (Guru)",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 395,
+  "te": "రాహువు",
+  "en": "Rahu",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 396,
+  "te": "ఏడాదంతా",
+  "en": "All year",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 397,
+  "te": "2027 పండుగలు",
+  "en": "2027 festivals",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 398,
+  "te": "దీన్ని ఎలా లెక్కించాం?",
+  "en": "How is this worked out?",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 399,
+  "te": "ఊర్ల సమాచారం:",
+  "en": "Place data:",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 400,
+  "te": "పుట్టిన వివరాలు",
+  "en": "Birth details",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 401,
+  "te": "ఈ వ్యక్తి మీకు ఏమవుతారు?",
+  "en": "Who is this person to you?",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 402,
+  "te": "పేరు (ఇష్టమైతే)",
+  "en": "Name (optional)",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 403,
+  "te": "తేదీ",
+  "en": "Date",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 404,
+  "te": "నెల",
+  "en": "Month",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 405,
+  "te": "సంవత్సరం",
+  "en": "Year",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 406,
+  "te": "పుట్టిన సమయం (తెలిస్తే)",
+  "en": "Birth time (if known)",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 407,
+  "te": "పుట్టిన ఊరు",
+  "en": "Birthplace",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 408,
+  "te": "నా ఫలితాలు చూడండి",
+  "en": "Show my results",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 409,
+  "te": "సేవ్ చేసి ఫలితాలు చూడండి",
+  "en": "Save and show my results",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 410,
+  "te": "ముందు ఒక ఉదాహరణ చూడండి",
+  "en": "See an example first",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 411,
+  "te": "ఈ పేరు తీసేయండి",
+  "en": "Remove this person",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 412,
+  "te": "మన ఇంటి ముఖ్యమైన రోజులు",
+  "en": "Our family days",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 413,
+  "te": "ఈ రోజును నిజంగా తీసేయాలా?",
+  "en": "Remove this day?",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 414,
+  "te": "ముఖ్యమైన రోజును చేర్చండి",
+  "en": "Add a family day",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 415,
+  "te": "మన ఇంటి ముఖ్యమైన రోజు",
+  "en": "Family day",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 416,
+  "te": "ఇది ఏ రోజు?",
+  "en": "What kind of day is it?",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 417,
+  "te": "ఆ పూజ లేదా రోజు పేరు",
+  "en": "Name of the puja or day",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 418,
+  "te": "ఎవరిది?",
+  "en": "Whose is it?",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 419,
+  "te": "ఉదా: సత్యనారాయణ వ్రతం",
+  "en": "e.g. Satyanarayana Vratam",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 420,
+  "te": "ఉదా: అమ్మ, నాన్న",
+  "en": "e.g. Amma and Nanna",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 421,
+  "te": "ఉదా: తాతయ్య",
+  "en": "e.g. Thatayya",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 422,
+  "te": "ప్రతి ఏడాది ఎలా చూసుకోవాలి?",
+  "en": "How do you keep it each year?",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 423,
+  "te": "తేదీ ప్రకారం",
+  "en": "By date",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 424,
+  "te": "తిథి ప్రకారం",
+  "en": "By tithi",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 425,
+  "te": "సంవత్సరం (తెలిస్తే)",
+  "en": "Year (if known)",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 426,
+  "te": "సేవ్ చేయండి",
+  "en": "Save",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 427,
+  "te": "వెనక్కి వెళ్లండి",
+  "en": "Go back",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 428,
+  "te": "ఈ రోజు",
+  "en": "Today",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 429,
+  "te": "కుటుంబం",
+  "en": "Family",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 430,
+  "te": "జాతకం",
+  "en": "Chart",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 431,
+  "te": "నిజంగా తీసేయాలా?",
+  "en": "Remove for good?",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 432,
+  "te": "కాపీ అయింది",
+  "en": "Copied",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 433,
+  "te": "కాపీ కాలేదు",
+  "en": "Could not copy",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 434,
+  "te": "పుట్టినరోజు",
+  "en": "Birthday",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 435,
+  "te": "పెళ్లిరోజు",
+  "en": "Anniversary",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 436,
+  "te": "ఎవరి పుట్టినరోజు? (పేరు)",
+  "en": "Whose birthday? (name)",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 437,
+  "te": "ఎవరి పెళ్లిరోజు? (పేర్లు)",
+  "en": "Whose anniversary? (names)",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 438,
+  "te": "ఉదా: అమ్మ",
+  "en": "e.g. Amma",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 439,
+  "te": "ఈ కార్డు ఎవరికి?",
+  "en": "Who is it for?",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 440,
+  "te": "ఎన్నో పుట్టినరోజు? (ఇష్టమైతే)",
+  "en": "Which birthday? (optional)",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 441,
+  "te": "ఎన్నో పెళ్లిరోజు? (ఇష్టమైతే)",
+  "en": "Which anniversary? (optional)",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 442,
+  "te": "బొమ్మ ఎంచుకోండి",
+  "en": "Choose a picture",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 443,
+  "te": "కార్డు కింద ఎవరి పేరు ఉండాలి?",
+  "en": "Whose name goes on the card?",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 444,
+  "te": "ఏ పండుగ?",
+  "en": "Which festival?",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 445,
+  "te": "గోడ క్యాలెండర్",
+  "en": "Wall calendar",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 446,
+  "te": "మూసేయండి",
+  "en": "Close",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 447,
+  "te": "ఉదా: మా కుటుంబం",
+  "en": "e.g. Our family",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 448,
+  "te": "నా క్యాలెండర్ తయారు చేయండి",
+  "en": "Make my calendar",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 449,
+  "te": "మొదటి పేజీ",
+  "en": "Cover",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 450,
+  "te": "గురు ఫలితాలు, ఇంటి రోజులు",
+  "en": "Jupiter and family days",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 451,
+  "te": "పండుగలు",
+  "en": "Festivals",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 452,
+  "te": "PDF సేవ్ చేయండి",
+  "en": "Save the PDF",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 453,
+  "te": "వివరాలు మార్చండి",
+  "en": "Change the details",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 454,
+  "te": "ఆపేయండి",
+  "en": "Stop",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 455,
+  "te": "వాహనం కొనడానికి",
+  "en": "Buy a vehicle",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 456,
+  "te": "బంగారం కొనడానికి",
+  "en": "Buy gold",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 457,
+  "te": "ప్రయాణానికి",
+  "en": "Travel",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 458,
+  "te": "వ్యాపారం మొదలుపెట్టడానికి",
+  "en": "Start a business",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 459,
+  "te": "ఇంట్లో పూజకు, వేడుకకు",
+  "en": "Puja or function at home",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 460,
+  "te": "చదువు లేదా కోర్సు మొదలుపెట్టడానికి",
+  "en": "Start studies or a course",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 461,
+  "te": "ప్రతి ఏడాది చేసే పూజ",
+  "en": "Yearly puja",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 462,
+  "te": "తద్దినం (సంవత్సరీకం)",
+  "en": "Taddinam (death anniversary)",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 463,
+  "te": "వేరే ముఖ్యమైన రోజు",
+  "en": "Another important day",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 464,
+  "te": "అదృష్ట క్యాలెండర్",
+  "en": "Fortune calendar",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 465,
+  "te": "తిథి పుట్టినరోజు",
+  "en": "Tithi birthday",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 466,
+  "te": "అదృష్ట సంఖ్య",
+  "en": "Lucky number",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 467,
+  "te": "మా కుటుంబం",
+  "en": "Our family",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 468,
+  "te": "2027 అదృష్ట క్యాలెండర్",
+  "en": "2027 Fortune Calendar",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 469,
+  "te": "ఊదా రంగు: మన ఇంటి రోజు",
+  "en": "Purple: family day",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 470,
+  "te": "ఊదా రంగు: మీ పుట్టినరోజు",
+  "en": "Purple: your birthday",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 471,
+  "te": "మంచి రోజులు",
+  "en": "Good days",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 472,
+  "te": "జాగ్రత్త రోజులు",
+  "en": "Careful days",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 473,
+  "te": "రాత్రి",
+  "en": "Night",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 474,
+  "te": "ఈ ఏడాది గురు ఫలితాలు",
+  "en": "What Jupiter brings this year",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 475,
+  "te": "2027 ముఖ్య ఫలితాలు",
+  "en": "Your 2027 at a glance",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 476,
+  "te": "2027 వర్జ్యం",
+  "en": "2027 varjyam",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 477,
+  "te": "లేదు",
+  "en": "None",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 478,
+  "te": "ఫోటో సేవ్ చేయండి",
+  "en": "Save the picture",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 479,
+  "te": "టెక్స్ట్ మాత్రమే కాపీ చేయండి",
+  "en": "Copy only the text",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 480,
+  "te": "ఈ వారం",
+  "en": "This week",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 481,
+  "te": "ఏ నెలైనా",
+  "en": "Any month",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 482,
+  "te": "నేను",
+  "en": "Me",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 483,
+  "te": "నా పుట్టినరోజు",
+  "en": "My birthday",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 484,
+  "te": "బొమ్మ 1",
+  "en": "Picture 1",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 485,
+  "te": "ఉదా: మంచిర్యాల",
+  "en": "e.g. Mancherial",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 486,
+  "te": "మరుసటి రోజు",
+  "en": "Next day",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 487,
+  "te": "అమ్మ: పుట్టినరోజు",
+  "en": "Amma: birthday",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 488,
+  "te": "అమ్మ: తద్దినం",
+  "en": "Amma: taddinam",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 489,
+  "te": "అమ్మ, నాన్న: 32వ పెళ్లిరోజు",
+  "en": "Amma, Nanna: 32nd wedding anniversary",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 490,
+  "te": "ఉగాది: శుభాకాంక్షల కార్డు",
+  "en": "Ugadi: wishes card",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 491,
+  "te": "3వ పాదం",
+  "en": "Pada 3",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 492,
+  "te": "డిసెంబర్ 31",
+  "en": "December 31",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 493,
+  "te": "ఏప్రిల్ నెల మీకు ఎలా ఉంటుంది?",
+  "en": "How is April for you?",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 494,
+  "te": "అమ్మ: ఏప్రిల్ నెల ఎలా ఉంటుంది?",
+  "en": "Amma: how is April?",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 495,
+  "te": "16 పేజీలు చూడండి",
+  "en": "See all 16 pages",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 496,
+  "te": "+ మరో 2",
+  "en": "+ 2 more",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 497,
+  "te": "రాత్రి 11:07",
+  "en": "11:07 at night",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 498,
+  "te": "8:15 PM వరకు",
+  "en": "until 8:15 PM",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 499,
+  "te": "అమ్మ (ఉదాహరణ)",
+  "en": "Amma (example)",
+  "part": "Buttons and headings"
+ },
+ {
+  "n": 500,
+  "te": "పుట్టిన తేదీ, నెల, సంవత్సరం ఇవ్వండి.",
+  "en": "Enter the birth date, month and year.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 501,
+  "te": "1900 నుంచి 2027 వరకు ఏదైనా సంవత్సరం రాయండి.",
+  "en": "Enter a year from 1900 to 2027.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 502,
+  "te": "ఆ నెలలో ఈ తేదీ ఉండదు.",
+  "en": "That month does not have this date.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 503,
+  "te": "పుట్టిన సమయాన్ని మరోసారి సరిచూసుకోండి",
+  "en": "Please double-check the birth time",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 504,
+  "te": "ఇవి ఉదాహరణ కోసం పెట్టిన పుట్టిన తేదీలు.",
+  "en": "You are seeing example birthdays.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 505,
+  "te": "ఈ సమయాల్లో కొత్త పనులు మొదలుపెట్టకండి",
+  "en": "Do not start new work at these times",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 506,
+  "te": "గోడ క్యాలెండర్ ప్రింట్ చేయండి, మీ వివరాలతో PDF",
+  "en": "Print a wall calendar, A PDF with your own details",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 507,
+  "te": "కనీసం ఒకరినైనా ఎంచుకోండి.",
+  "en": "Choose at least one person.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 508,
+  "te": "అందరికీ కలిసొచ్చే రోజు దొరకలేదు. ఉన్నవాటిలో మంచి రోజులు ఇవి; ఎవరు జాగ్రత్తగా ఉండాలో చూడండి.",
+  "en": "No day suits everyone. These come closest; see who should be careful.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 509,
+  "te": "ఈ నెలలో సరైన రోజు లేదు. వేరే నెల ఎంచుకోండి.",
+  "en": "No suitable day this month. Choose another month.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 510,
+  "te": "ఇది మంచి రోజుల చిన్న జాబితా మాత్రమే. పెళ్లి, గృహప్రవేశం వంటి శుభకార్యాలకు మీ పురోహితుడిని అడిగి ముహూర్తం పెట్టించుకోండి.",
+  "en": "This is only a shortlist. For a wedding or gruhapravesam, fix the muhurtham with your priest.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 511,
+  "te": "ఇక్కడ ఇప్పుడు ఎవరి పేరూ లేదు. ఫలితాలు చూడాలంటే మీ పుట్టిన తేదీ ఇవ్వండి.",
+  "en": "No one is here now. Enter your birthday to see results.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 512,
+  "te": "రాహుకాలం, పండుగల సమయాలు ఈ ఊరి ప్రకారం చూపిస్తాం. మీ కుటుంబ వివరాలు మీ ఫోన్ లేదా కంప్యూటర్‌లోని ఈ బ్రౌజర్‌లోనే ఉంటాయి; బ్రౌజర్ డేటా తీసేస్తే అవి కూడా పోతాయి.",
+  "en": "Rahu kalam and festival times follow this town. Your family details stay in this browser on this device; clearing browser data removes them.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 513,
+  "te": "శని వల్ల శ్రద్ధ పెట్టాల్సిన విషయాలు",
+  "en": "Where Saturn asks for effort",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 514,
+  "te": "పుట్టిన సమయంలో చంద్రుడు ఉన్న స్థానాన్ని బట్టి రాశి, నక్షత్రం తెలుస్తాయి. సూర్యోదయ సమయానికి ఉన్న చంద్రబలం, తారాబలం కలిపి ఆ రోజు ఫలితం చెబుతాం. నెల ఫలితాలు గ్రహ గోచారాన్ని బట్టి చెబుతాం (లాహిరి అయనాంశ).",
+  "en": "Rasi and star come from the Moon at birth. Each day combines Chandra balam and Tara balam at sunrise. Monthly results come from planet transits (Lahiri ayanamsa).",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 515,
+  "te": "కుటుంబమంతటికీ కలిపి చూసినప్పుడు: ఎవరికీ జాగ్రత్త రోజు కాకుండా, కనీసం సగం మందికి మంచి రోజైతే అది \"మంచి రోజు\". సగం మందికి లేదా అంతకన్నా ఎక్కువ మందికి జాగ్రత్త రోజైతే అది \"జాగ్రత్త\".",
+  "en": "For the whole family: a day is good when nobody needs care and at least half have a good day. It is a careful day when half or more need care.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 516,
+  "te": "మంచి రోజు వెతికేటప్పుడు ఆ పనికి అనుకూలమైన నక్షత్రం, వారం చూస్తాం; చవితి, అష్టమి, నవమి, చతుర్దశి, అమావాస్య, రాహుకాలం, యమగండం, వర్జ్యం, దుర్ముహూర్తం వదిలేస్తాం.",
+  "en": "The day finder looks for a star and weekday that favour the purpose, and leaves out Chavithi, Ashtami, Navami, Chaturdasi, Amavasya, Rahu kalam, Yamagandam, varjyam and durmuhurtham.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 517,
+  "te": "ఇవి సంప్రదాయం ప్రకారం చెప్పిన ఫలితాలు మాత్రమే, కచ్చితంగా జరుగుతాయని కాదు. ఆరోగ్యం, డబ్బుకు సంబంధించిన నిర్ణయాలకు నిపుణులను అడగండి. పండుగ తేదీలు పంచాంగాన్ని బట్టి ఒక రోజు అటూ ఇటూ కావచ్చు.",
+  "en": "This is guidance from tradition, not a certain prediction. Ask a professional about health or money. Festival dates can differ by a day between almanacs.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 518,
+  "te": "ఆ రోజు నక్షత్రం లేదా రాశి మారింది. మీది తెలిస్తే ఎంచుకోండి:",
+  "en": "The star or rasi changed that day. Choose yours if you know it:",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 519,
+  "te": "నమస్కారం! మీ 2027 ఎలా ఉంటుందో చూడండి",
+  "en": "Namaskaram! See how your 2027 looks",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 520,
+  "te": "మీ పుట్టిన తేదీ ఇవ్వండి. మీకు ఏ రోజు మంచిదో, ఏ రోజు జాగ్రత్తగా ఉండాలో చూపిస్తాం.",
+  "en": "Enter your birthday. We will show which days are good for you and which need care.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 521,
+  "te": "మీ కుటుంబ సభ్యులను తర్వాత చేర్చవచ్చు. మీ వివరాలు ఈ బ్రౌజర్‌లోనే ఉంటాయి.",
+  "en": "You can add your family later. Your details stay in this browser.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 522,
+  "te": "పెళ్లిరోజులు, ప్రతి ఏడాది చేసే పూజలు, తద్దినాలు ఇక్కడ చేర్చండి. ఆ రోజున క్యాలెండర్‌లో కనిపిస్తాయి.",
+  "en": "Add wedding anniversaries, yearly pujas and taddinams here. They will show on their day in the calendar.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 523,
+  "te": "తద్దినానికి మధ్యాహ్నం తర్వాత ఆ తిథి ఉన్న రోజు చూపిస్తాం. మీ పురోహితుడిని అడిగి నిర్ధారించుకోండి.",
+  "en": "For a taddinam we show the day the tithi runs in the afternoon. Please confirm it with your priest.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 524,
+  "te": "పుట్టిన ఊరు రాసి, జాబితా నుంచి ఎంచుకోండి. మీ ఊరు లేకపోతే దగ్గర్లోని పట్టణం ఎంచుకోండి.",
+  "en": "Type your birthplace and pick it from the list. If it is not there, pick the nearest town.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 525,
+  "te": "వెతుకుతున్నాం…",
+  "en": "Searching…",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 526,
+  "te": "ఊర్ల జాబితా తెరుచుకోలేదు. ఇంటర్నెట్ కనెక్షన్ చూసి మళ్లీ ప్రయత్నించండి.",
+  "en": "The place list did not load. Check your connection and try again.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 527,
+  "te": "దొరకలేదు. స్పెల్లింగ్ మార్చి చూడండి, లేదా దగ్గర్లోని పట్టణం పేరు రాయండి.",
+  "en": "Not found. Try another spelling or the nearest town.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 528,
+  "te": "సేవ్ చేసి, వాట్సాప్‌లో ఫోటోగా పంపండి.",
+  "en": "Save it, then send it as a photo on WhatsApp.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 529,
+  "te": "ఫోన్‌లో ఫోటోను నొక్కి పట్టుకుని సేవ్ చేయండి లేదా షేర్ చేయండి. కంప్యూటర్‌లో రైట్ క్లిక్ చేయండి.",
+  "en": "On a phone, press and hold the picture to save or share it. On a computer, right-click it.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 530,
+  "te": "ఫోటో తయారవుతోంది…",
+  "en": "Making the picture…",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 531,
+  "te": "ఫోటో తయారు కాలేదు. మళ్లీ ప్రయత్నించండి.",
+  "en": "The picture could not be made. Please try again.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 532,
+  "te": "సేవ్ అయింది. ఇప్పుడు వాట్సాప్‌లో పంపండి.",
+  "en": "Saved. Now send it on WhatsApp.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 533,
+  "te": "సేవ్ కాలేదు. ఫోటోను నొక్కి పట్టుకుని సేవ్ చేయండి.",
+  "en": "Not saved. Press and hold the picture to save it.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 534,
+  "te": "టెక్స్ట్ కాపీ అయింది. వాట్సాప్‌లో పేస్ట్ చేయండి.",
+  "en": "Text copied. Paste it in WhatsApp.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 535,
+  "te": "కాపీ కాలేదు.",
+  "en": "Could not copy.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 536,
+  "te": "మీ పేరుతో క్యాలెండర్ తయారు చేయాలంటే ముందుగా మీ పుట్టిన తేదీ ఇవ్వండి.",
+  "en": "To make a calendar of your own, first enter your birthday.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 537,
+  "te": "మొదటి పేజీలో ఏ పేరు ఉండాలి? (ఇష్టమైతే)",
+  "en": "Name on the cover (optional)",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 538,
+  "te": "పెద్ద గోడ క్యాలెండర్ కావాలంటే PDFని ప్రింటింగ్ షాప్‌లో ఇచ్చి A3 సైజ్‌లో ప్రింట్ చేయించండి.",
+  "en": "For a big wall calendar, take the PDF to a print shop and ask for A3.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 539,
+  "te": "ఇంట్లో A4 పేపర్‌పై ప్రింట్ చేయాలంటే “Fit to page” ఎంచుకోండి.",
+  "en": "To print at home on A4, choose “Fit to page”.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 540,
+  "te": "మీ క్యాలెండర్ సిద్ధంగా ఉంది.",
+  "en": "Your calendar is ready.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 541,
+  "te": "మీ క్యాలెండర్ సిద్ధంగా ఉంది. ఇక్కడ PDF సేవ్ చేయడం కుదరదు, కాబట్టి ఒక్కో పేజీని ఫోటోగా సేవ్ చేసుకోండి: ఫోన్‌లో పేజీని నొక్కి పట్టుకోండి, కంప్యూటర్‌లో రైట్ క్లిక్ చేయండి. తర్వాత ఆ ఫోటోలను ప్రింట్ చేయండి.",
+  "en": "Your calendar is ready. A PDF cannot be saved here, so save each page as a picture: press and hold it on a phone, or right-click it on a computer. Then print the pictures.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 542,
+  "te": "మీ క్యాలెండర్ తయారవుతోంది. కాసేపు ఆగండి; ఈ పేజీని మూసేయకండి.",
+  "en": "Making your calendar. This can take a little while; keep this page open.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 543,
+  "te": "క్యాలెండర్ తయారు కాలేదు. మళ్లీ ప్రయత్నించండి.",
+  "en": "The calendar could not be made. Please try again.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 544,
+  "te": "PDF సేవ్ అయింది.",
+  "en": "The PDF is saved.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 545,
+  "te": "PDF సేవ్ కాలేదు. కావాలంటే మళ్లీ నొక్కండి.",
+  "en": "The PDF was not saved. Tap again if you want it.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 546,
+  "te": "ఇక్కడ PDF సేవ్ కాలేదు. ఈ పేజీని కంప్యూటర్‌లో లేదా బ్రౌజర్‌లో తెరిచి ప్రయత్నించండి, లేదా కింద ఉన్న పేజీలను ఫోటోలుగా సేవ్ చేసుకోండి.",
+  "en": "The PDF could not be saved here. Try in a browser or on a computer, or save the pages below as pictures.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 547,
+  "te": "ఇది ఏ రోజో ఎంచుకోండి.",
+  "en": "Choose what kind of day this is.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 548,
+  "te": "ఆ పూజ లేదా రోజు పేరు రాయండి.",
+  "en": "Write the name of the puja or day.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 549,
+  "te": "మాసం, తిథి ఎంచుకోండి.",
+  "en": "Choose the masam and tithi.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 550,
+  "te": "తేదీ, నెల ఎంచుకోండి.",
+  "en": "Choose the date and month.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 551,
+  "te": "ఈ సమయాల్లో కొత్త పనులు మొదలుపెట్టకండి (సుమారు సమయాలు; ప్రతి రోజు వర్జ్యం చివరి పేజీల్లో ఉంది)",
+  "en": "Do not start new work at these times (approximate; varjyam for each day is on the last pages)",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 552,
+  "te": "ఈ సమయాల్లో కొత్త పనులు, ప్రయాణాలు మొదలుపెట్టకండి. + అంటే అర్ధరాత్రి దాటాక, మరుసటి రోజు తెల్లవారుజామున.",
+  "en": "Do not start new work or journeys at these times. + means after midnight, early the next morning.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 553,
+  "te": "శుభాకాంక్షల కార్డు. తర్వాతి పండుగ: ఉగాది, ఏప్రిల్ 7",
+  "en": "Wishes card. Next festival: Ugadi, April 7",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 554,
+  "te": "ఎందుకు: అనూరాధ నక్షత్రం, ద్వాదశి, సోమవారం ఈ పనికి అనుకూలం",
+  "en": "Why: Anuradha star, Dwadasi and Monday favour this",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 555,
+  "te": "6:42 PM నుంచి హస్త నక్షత్రం మొదలైంది (మీరు ఇచ్చిన సమయం తర్వాత 5 నిమిషాలకే). అసలు పుట్టిన సమయం ఆ తర్వాత అయితే, నక్షత్రం హస్త, రాశి కన్య అవుతుంది.",
+  "en": "The star changed to Hasta at 6:42 PM, 5 min after your time. If the real birth time was later, the star is Hasta and the rasi is Kanya.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 556,
+  "te": "6:42 PM వరకు హస్త నక్షత్రం ఉంది (మీరు ఇచ్చిన సమయానికి 5 నిమిషాల ముందు వరకు). అసలు పుట్టిన సమయం అంతకన్నా ముందు అయితే, నక్షత్రం హస్త, రాశి కన్య అవుతుంది.",
+  "en": "Hasta ran until 6:42 PM, 5 min before your time. If the real birth time was earlier, the star is Hasta and the rasi is Kanya.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 557,
+  "te": "6:42 PM నుంచి చంద్రుడు కన్యా రాశిలో ఉన్నాడు (మీరు ఇచ్చిన సమయం తర్వాత ఒక్క నిమిషంలోనే). అసలు పుట్టిన సమయం ఆ తర్వాత అయితే రాశి మారుతుంది.",
+  "en": "The Moon moved into Kanya at 6:42 PM, 1 min after your time. A later birth time would change the rasi.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 558,
+  "te": "6:42 PM వరకు చంద్రుడు కన్యా రాశిలో ఉన్నాడు (మీరు ఇచ్చిన సమయానికి ఒక్క నిమిషం ముందు వరకు). అసలు పుట్టిన సమయం అంతకన్నా ముందు అయితే రాశి మారుతుంది.",
+  "en": "The Moon was in Kanya until 6:42 PM, 1 min before your time. An earlier birth time would change the rasi.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 559,
+  "te": "5 నిమిషాలు ఆలస్యంగా పుట్టి ఉంటే లగ్నం కన్య అవుతుంది.",
+  "en": "If the birth time was 5 min later, the lagnam would be Kanya.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 560,
+  "te": "5 నిమిషాలు ముందుగా పుట్టి ఉంటే లగ్నం కన్య అవుతుంది.",
+  "en": "If the birth time was 5 min earlier, the lagnam would be Kanya.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 561,
+  "te": "“మంచి” ఊరిని జాబితా నుంచి ఎంచుకోలేదు. జాబితాలో కనిపించే ఊరి పేరును నొక్కండి.",
+  "en": "“Manchi” was not picked. Tap the town in the list.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 562,
+  "te": "ఒక క్యాలెండర్‌లో 6 మంది వరకు పెట్టవచ్చు.",
+  "en": "One calendar holds up to 6 people.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 563,
+  "te": "సమయాలు మంచిర్యాల ప్రకారం ఉంటాయి. వేరే ఊరు కావాలంటే కుటుంబం పేజీలో మార్చండి.",
+  "en": "Times are for Mancherial. To change the town, go to the Family page.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 564,
+  "te": "PDF డౌన్‌లోడ్ అవుతోంది. మీ ఫోన్ లేదా కంప్యూటర్‌లోని Downloadsలో చూడండి.",
+  "en": "The PDF is downloading. Look in Downloads on your phone or computer.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 565,
+  "te": "సూర్యోదయం నుంచి మరుసటి రోజు సూర్యోదయం వరకు ఒక రోజుగా లెక్కించాం. సమయాలు మంచిర్యాల ప్రకారం. ఎర్ర గడులు ఆదివారాలు.",
+  "en": "A day runs from sunrise to the next sunrise. Times are for Mancherial. Red boxes are Sundays.",
+  "part": "Help text and messages"
+ },
+ {
+  "n": 566,
+  "te": "తిథి, నక్షత్రం సూర్యోదయ సమయానివి; రాహుకాలం సుమారుగా ఇచ్చాం. చంద్రబలం, తారాబలం, గ్రహ గోచారం ఆధారంగా లెక్కించాం (లాహిరి అయనాంశ).",
+  "en": "Tithi and star are those at sunrise; Rahu kalam is approximate. Worked out from Chandra balam, Tara balam and planet transits (Lahiri ayanamsa).",
+  "part": "Help text and messages"
+ }
+]

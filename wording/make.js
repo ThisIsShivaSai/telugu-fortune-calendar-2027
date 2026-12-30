@@ -1,0 +1,62 @@
+// Builds the numbered Telugu wording sheet from the calendar's own files. Usage: node wording/make.js
+const fs=require('fs'),R=f=>fs.readFileSync('site/'+f,'utf8'),F=require('../site/fortunes.js'),Dt=require('../site/dates.js');
+const vm=require('vm'),ctx={module:undefined,document:{},console};vm.createContext(ctx);vm.runInContext(['panchang','fortunes','scenes','family','wishes'].map(f=>R(f+'.js')).join('\n;')+'\n;globalThis.X=Family;globalThis.W=Wishes',ctx);const {X,W}=ctx;
+const TE=/[\u0C00-\u0C7F]/,clean=s=>s.replace(/<small>/g,', ').replace(/<[^>]+>/g,'').replace(/\s+/g,' ').replace(/ , /g,', ').trim();
+const pairs=(s)=>{const q="(?:'((?:[^'\\\\\\n]|\\\\.)*)'|`((?:[^`\\\\]|\\\\.)*)`|\"([^\"\\n]*)\")",out=[];for(let p=0;p<s.length;p++){if(!/['`"]/.test(s[p]))continue;const r=new RegExp(q+'\\s*,\\s*'+q,'y');r.lastIndex=p;const x=r.exec(s);if(!x)continue;const a=x[1]??x[2]??x[3],b=x[4]??x[5]??x[6];if(!TE.test(a)||TE.test(b)||!/[A-Za-z]/.test(b)||/^(Asia|America|Europe|Australia|Pacific)\//.test(b))continue;out.push([a,b]);p+=x[0].length-1}return out};
+const seen=new Set(),sec=[],S=(te,en,note,compact)=>sec.push({te,en,note,compact,rows:[]}),add=(a,b,tag)=>{a=clean(a);if(seen.has(a))return;seen.add(a);sec.at(-1).rows.push([a,clean(b||''),tag||''])};
+const nth=i=>`${i+1}వ స్థానం`;
+S('ప్రతి రోజు ఫలితాలు','Daily results','ఇవి అందరూ రోజూ చదివే మాటలు. జన్మ రాశి నుంచి చంద్రుడు ఉన్న స్థానాన్ని బట్టి వస్తాయి.');
+[['మంచి రోజు','Good day'],['మామూలు రోజు','Ordinary day'],['జాగ్రత్త','Be careful'],['మీ కుటుంబానికి మంచి రోజు','Good day for your family'],['జాగ్రత్తగా ఉండండి','Be careful today']].forEach(r=>add(...r));
+F.moon.forEach((r,i)=>add(...r,'చంద్రుడు '+nth(i)));F.tara.forEach(r=>add(`${r[0]}: ${r[2]}`,`${r[1]}: ${r[3]}`));
+add('తారాబలం బాగుంది కాబట్టి కొంత ఊరటగా ఉంటుంది.','Your star is supportive, which softens the day.');add('కానీ తారాబలం తక్కువగా ఉంది, అందుకే తొందరపడకండి.','Your star is weak today, though, so do not rush.');
+const pp=(...rel)=>rel.map((r,i)=>({p:{rel:r,nm:''},i}));for(const l of [['me'],['amma'],['son'],['daughter','me'],['tammudu'],['amma','nanna','me']])add(...X.basis(pp(...l)));
+S('పుట్టినరోజు, పెళ్లిరోజు శుభాకాంక్షలు','Birthday and anniversary cards','వాట్సాప్‌లో పంపే కార్డులపై ఉండే మాటలు.');
+for(const k of ['bday','ann']){for(const te of [''])for(const n of ['',k==='bday'?'60':'25'])add(W.greet({k,who:0,nm:'',n},true).b,W.greet({k,who:0,nm:'',n},false).b);for(const w of W.G[k].who){add(w[2],w[3],w[0]);if(w[5])add(...w[5])}}add(...W.DEF);
+S('పండుగ శుభాకాంక్షలు','Festival wishes cards','పండుగ పేరు, ఆ తర్వాత శుభాకాంక్షలు.');
+for(const k in W.T){const a=W.words(k,true),b=W.words(k,false);add(`${a.full}. ${a.msg}`,`${b.full}. ${b.msg}`)}
+S('నెల ఫలితాలు','Monthly advice','ప్రతి నెలా ఒక్కో విషయానికి ఒక మాట చూపిస్తాం.');
+F.area.forEach((a,i)=>F.areaText[i].forEach((l,j)=>l.forEach(r=>add(...r,`${a[0]} · ${['జాగ్రత్త','మామూలు','అనుకూలం'][j]}`))));
+S('లగ్న ఫలితాలు','Lagnam','');F.lagna.forEach((r,i)=>add(...r,F.rasi[i][0]+' లగ్నం'));
+S('గురు, శని, రాహు ఫలితాలు','Jupiter, Saturn and Rahu','జన్మ రాశి నుంచి ఆ గ్రహం ఉన్న స్థానాన్ని బట్టి.');
+[['jup','గురువు'],['sat','శని'],['rahu','రాహువు']].forEach(([k,n])=>F[k].forEach((r,i)=>add(...r,n+' '+nth(i))));F.bhava.forEach((r,i)=>add(...r,'లగ్నం నుంచి '+nth(i)));
+S('పండుగల పేర్లు','Festival names','',1);pairs(R('panchang.js')).forEach(r=>add(...r));
+S('పంచాంగం పేర్లు','Panchangam names','రాశులు, నక్షత్రాలు, తిథులు, మాసాలు, రోజులు, రంగులు.',1);
+F.rasi.forEach(r=>add(...r));F.nak.forEach(r=>add(...r));F.tithi.forEach(r=>add(...r));F.masam.forEach(r=>add(...r));F.month.forEach(r=>add(...r));F.day.forEach(r=>add(...r));F.luck.forEach(l=>add(l[2],l[3]));F.area.forEach(r=>add(...r));F.stem.forEach((s,i)=>add(s+' రాశిలో','in '+F.rasi[i][1]));Object.values(X.REL).forEach(r=>add(...r));add('వ్యక్తి 1','Person 1');
+// the page, the family-day form and the printed calendar: short labels first, then full sentences
+const wall=R('wall.js'),ui=[...pairs(R('index.html').split('<script>{')[1]),...X.WANT.map(w=>w.t),...Object.values(Dt.KIND),...pairs(R('dates.js')),...pairs(wall)];
+const EX=[
+ ['ఫోటో సేవ్ చేయండి','Save the picture'],['టెక్స్ట్ మాత్రమే కాపీ చేయండి','Copy only the text'],['2027 అదృష్ట క్యాలెండర్','2027 fortune calendar'],['ఈ వారం','This week'],['ఏ నెలైనా','Any month'],['నేను','Me'],['నా పుట్టినరోజు','My birthday'],['బొమ్మ 1','Picture 1'],['ఉదా: మంచిర్యాల','e.g. Mancherial'],['మరుసటి రోజు','Next day'],
+ ['అమ్మ: పుట్టినరోజు','Amma: birthday'],['అమ్మ: తద్దినం','Amma: taddinam'],['అమ్మ, నాన్న: 32వ పెళ్లిరోజు','Amma, Nanna: 32nd wedding anniversary'],['ఉగాది: శుభాకాంక్షల కార్డు','Ugadi: wishes card'],['శుభాకాంక్షల కార్డు. తర్వాతి పండుగ: ఉగాది, ఏప్రిల్ 7','Wishes card. Next festival: Ugadi, April 7'],['3వ పాదం','Pada 3'],['డిసెంబర్ 31','December 31'],['ఏప్రిల్ నెల మీకు ఎలా ఉంటుంది?','How is April for you?'],['అమ్మ: ఏప్రిల్ నెల ఎలా ఉంటుంది?','Amma: how is April?'],['ఎందుకు: అనూరాధ నక్షత్రం, ద్వాదశి, సోమవారం ఈ పనికి అనుకూలం','Why: Anuradha star, Dwadasi and Monday favour this'],
+ ['పుట్టిన సమయాన్ని మరోసారి సరిచూసుకోండి','Please double-check the birth time'],
+ ['6:42 PM నుంచి హస్త నక్షత్రం మొదలైంది (మీరు ఇచ్చిన సమయం తర్వాత 5 నిమిషాలకే). అసలు పుట్టిన సమయం ఆ తర్వాత అయితే, నక్షత్రం హస్త, రాశి కన్య అవుతుంది.','The star changed to Hasta at 6:42 PM, 5 min after your time. If the real birth time was later, the star is Hasta and the rasi is Kanya.'],
+ ['6:42 PM వరకు హస్త నక్షత్రం ఉంది (మీరు ఇచ్చిన సమయానికి 5 నిమిషాల ముందు వరకు). అసలు పుట్టిన సమయం అంతకన్నా ముందు అయితే, నక్షత్రం హస్త, రాశి కన్య అవుతుంది.','Hasta ran until 6:42 PM, 5 min before your time. If the real birth time was earlier, the star is Hasta and the rasi is Kanya.'],
+ ['6:42 PM నుంచి చంద్రుడు కన్యా రాశిలో ఉన్నాడు (మీరు ఇచ్చిన సమయం తర్వాత ఒక్క నిమిషంలోనే). అసలు పుట్టిన సమయం ఆ తర్వాత అయితే రాశి మారుతుంది.','The Moon moved into Kanya at 6:42 PM, 1 min after your time. A later birth time would change the rasi.'],
+ ['6:42 PM వరకు చంద్రుడు కన్యా రాశిలో ఉన్నాడు (మీరు ఇచ్చిన సమయానికి ఒక్క నిమిషం ముందు వరకు). అసలు పుట్టిన సమయం అంతకన్నా ముందు అయితే రాశి మారుతుంది.','The Moon was in Kanya until 6:42 PM, 1 min before your time. An earlier birth time would change the rasi.'],
+ ['5 నిమిషాలు ఆలస్యంగా పుట్టి ఉంటే లగ్నం కన్య అవుతుంది.','If the birth time was 5 min later, the lagnam would be Kanya.'],['5 నిమిషాలు ముందుగా పుట్టి ఉంటే లగ్నం కన్య అవుతుంది.','If the birth time was 5 min earlier, the lagnam would be Kanya.'],
+ ['“మంచి” ఊరిని జాబితా నుంచి ఎంచుకోలేదు. జాబితాలో కనిపించే ఊరి పేరును నొక్కండి.','“Manchi” was not picked. Tap the town in the list.'],['ఒక క్యాలెండర్‌లో 6 మంది వరకు పెట్టవచ్చు.','One calendar holds up to 6 people.'],['సమయాలు మంచిర్యాల ప్రకారం ఉంటాయి. వేరే ఊరు కావాలంటే కుటుంబం పేజీలో మార్చండి.','Times are for Mancherial. To change the town, go to the Family page.'],['16 పేజీలు చూడండి','See all 16 pages'],
+ ['PDF డౌన్‌లోడ్ అవుతోంది. మీ ఫోన్ లేదా కంప్యూటర్‌లోని Downloadsలో చూడండి.','The PDF is downloading. Look in Downloads on your phone or computer.'],
+ ['+ మరో 2','+ 2 more'],['రాత్రి 11:07','11:07 at night'],['సూర్యోదయం నుంచి మరుసటి రోజు సూర్యోదయం వరకు ఒక రోజుగా లెక్కించాం. సమయాలు మంచిర్యాల ప్రకారం. ఎర్ర గడులు ఆదివారాలు.','A day runs from sunrise to the next sunrise. Times are for Mancherial. Red boxes are Sundays.'],
+ ['తిథి, నక్షత్రం సూర్యోదయ సమయానివి; రాహుకాలం సుమారుగా ఇచ్చాం. చంద్రబలం, తారాబలం, గ్రహ గోచారం ఆధారంగా లెక్కించాం (లాహిరి అయనాంశ).','Tithi and star are those at sunrise; Rahu kalam is approximate. Worked out from Chandra balam, Tara balam and planet transits (Lahiri ayanamsa).']];
+const FR=new Set(['వ పాదం','వరకు']);const all=[...ui.filter(([a])=>!/\$\{|:''\}/.test(a)&&!FR.has(clean(a))),...EX],bad=a=>/^[,(]/.test(clean(a))&&clean(a).length<20;
+const short=all.filter(([a])=>clean(a).length<=34&&!/[.!…]$/.test(clean(a))),long=all.filter(r=>!short.includes(r));
+S('బటన్లు, శీర్షికలు','Buttons and headings','పేజీలో, ప్రింట్ క్యాలెండర్‌లో కనిపించే చిన్న మాటలు.',1);short.filter(([a])=>!bad(a)).forEach(r=>add(...r));add('రాత్రి 8 గంటల వరకు'.replace('రాత్రి 8 గంటల','8:15 PM'),'until 8:15 PM');add('అమ్మ (ఉదాహరణ)','Amma (example)');
+S('సూచనలు, సందేశాలు','Help text and messages','');long.forEach(r=>add(...r));
+// numbering
+let n=0;for(const s of sec)s.rows=s.rows.map(r=>[++n,...r]);
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;'),TN=['అ','ఆ'];
+const page=(sec,SHORT)=>`<!DOCTYPE html><html lang="te"><meta charset="utf-8"><title>2027 అదృష్ట క్యాలెండర్: తెలుగు మాటల పరిశీలన</title><link href="https://fonts.googleapis.com/css2?family=Anek+Telugu:wght@400;500;600;700;800&family=Ramabhadra&display=block" rel="stylesheet"><style>
+@page{size:A4;margin:14mm 13mm 15mm}*{box-sizing:border-box}body{margin:0;font:500 13.5pt/1.45 "Anek Telugu",sans-serif;color:#2b0a08}h1,h2{font-family:Ramabhadra;font-weight:400;margin:0;color:#a50f18;line-height:1.25}h1{font-size:27pt;margin-bottom:4mm}h2{font-size:18pt;border-bottom:2pt solid #ffc526;padding-bottom:2mm;break-after:avoid}h2 small{font:600 11pt "Anek Telugu";color:#6d4038;margin-left:3mm}section{margin-top:7mm}.nt{margin:2mm 0 0;color:#6d4038;font-size:12pt;break-after:avoid}
+.how{border:1.5pt solid #ffc526;border-radius:3mm;padding:4mm 5mm;margin-top:5mm}.how ol{margin:1mm 0 0;padding-left:7mm}.how li{margin:1mm 0}.en{font-size:10.5pt;color:#6d4038;line-height:1.35}.toc{width:100%;border-collapse:collapse;margin-top:5mm}.toc td{padding:1.4mm 2mm;border-bottom:.6pt solid #ead6c4}.toc td:last-child{text-align:right;font-weight:700}.top3{background:#fff3cf}
+.r{display:grid;grid-template-columns:11mm 1fr;gap:0 2mm;padding:1.6mm 0 1.4mm;border-bottom:.6pt solid #d9c2b0;break-inside:avoid}.r>b{color:#a50f18;font-size:12pt;padding-top:.5mm}.r .tg{font-size:10.5pt;margin-right:3mm;font-weight:600;color:#6a1b7a}.ln{height:6.5mm;border-bottom:.7pt dotted #8b5a2a;grid-column:2}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:0 5mm;margin-top:1mm}.g .r{grid-template-columns:9mm 1fr;padding:1.2mm 0 .8mm}.sg{margin-top:10mm;display:flex;gap:10mm}.sg div{flex:1;border-bottom:.8pt solid #2b0a08;height:12mm;font-size:12pt}.pg2{break-before:page}
+</style><body><h1>2027 అదృష్ట క్యాలెండర్</h1><div style="font-size:16pt;font-weight:700">తెలుగు మాటల పరిశీలన</div><div class="en">Telugu wording check. ${sec.at(-1).rows.at(-1)[0]} numbered lines.</div>
+<div class="how"><b>పెద్దలకు నమస్కారం.</b> ఈ క్యాలెండర్‌లోని తెలుగు మాటలు సరిగ్గా, సహజంగా ఉన్నాయో లేదో దయచేసి చూడండి.<ol><li>బాగున్న మాటలను అలాగే వదిలేయండి.</li><li>తప్పు ఉంటే ఆ నంబర్ చుట్టూ సున్నా చుట్టి, సరైన మాట కింద లేదా పక్కన రాయండి.</li><li>ఫోన్‌లో చూస్తుంటే నంబర్, సరైన మాట వాట్సాప్‌లో పంపండి. ఉదాహరణ: “12: సరైన మాట”.</li>${SHORT?'':'<li>సమయం తక్కువ ఉంటే పసుపు రంగులో ఉన్న మొదటి మూడు భాగాలు చూస్తే చాలు.</li>'}</ol><div class="en" style="margin-top:2mm">Leave good lines alone. Circle the number of a wrong one and write the correct words below or beside it, or send the number and the correct words on WhatsApp.${SHORT?'':' Short of time? The first three parts matter most.'}</div></div>
+<table class="toc">${sec.map((s,i)=>`<tr class="${i<3?'top3':''}"><td>${i+1}. ${s.te} <span class="en">${s.en}</span></td><td>${s.rows[0][0]} – ${s.rows.at(-1)[0]}</td></tr>`).join('')}</table>
+<div class="sg"><div>పేరు:</div><div>తేదీ:</div></div>
+${sec.map((s,i)=>`<section class="${i===0?'pg2':''}"><h2>${i+1}. ${s.te}<small>${s.en}</small></h2>${s.note?`<p class="nt">${s.note}</p>`:''}<div class="${s.compact?'g':''}">${s.rows.map(([k,a,b,t])=>`<div class="r"><b>${k}</b><div>${esc(a)}<div class="en">${t?`<span class="tg">${esc(t)}</span>`:''}${esc(b)}</div></div>${s.compact?'':'<div class="ln"></div>'}</div>`).join('')}</div></section>`).join('')}</body></html>`;
+fs.writeFileSync('wording/sheet.html',page(sec,0));fs.writeFileSync('wording/short.html',page(sec.slice(0,3),1));fs.writeFileSync('wording/numbers.json',JSON.stringify(sec.flatMap(s=>s.rows.map(([k,a,b])=>({n:k,te:a,en:b,part:s.en}))),null,1));
+console.log(sec.map(s=>s.en+': '+s.rows.length).join('\n'),'\ntotal',n);
+// coverage: every Telugu word in the calendar must be somewhere in the sheet
+const txt=sec.flatMap(s=>s.rows.flatMap(r=>[r[1],r[3]])).join(' ')+sec.map(s=>s.te).join(' '),have=new Set(txt.match(/[\u0C00-\u0C7F\u200c]+/g)),miss={};
+for(const f of ['index.html','fortunes.js','family.js','panchang.js','dates.js','wishes.js','wall.js'])for(const w of new Set(R(f).match(/[\u0C00-\u0C7F\u200c]+/g)))if(!have.has(w))(miss[f]??=[]).push(w);
+console.log(JSON.stringify(miss));
